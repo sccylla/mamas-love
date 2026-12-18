@@ -4,3 +4,4 @@ Disallow: /admin
 Disallow: /api/
 
 Sitemap: https://www.mamaslove.ng/sitemap.xml
+Sitemap: https://www.mamaslove.ng/sitemap-baby-names.xml

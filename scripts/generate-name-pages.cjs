@@ -81,8 +81,9 @@ ${groups.map(c=>`<details id="origin-${slug(c)}"><summary>${esc(label(c))} names
   files['names.html']=index;
   const cleaned=sitemap.replace(/\s*<url><loc>https:\/\/www\.mamaslove\.ng\/baby-names\/[^<]*<\/loc><\/url>/g,'');
   files['sitemap.xml']=cleaned.replace('</urlset>',names.map(n=>`  <url><loc>${origin+url(n)}</loc></url>`).join('\n')+'\n</urlset>');
+  files['sitemap-baby-names.xml']='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+names.map(n=>`  <url><loc>${origin+url(n)}</loc></url>`).join('\n')+'\n</urlset>\n';
   return files;
 };
 const files = build(...['assets/names-data.js','assets/name-pronunciation-data.js','names.html','sitemap.xml'].map(p=>fs.readFileSync(p,'utf8')));
 for(const [file,html] of Object.entries(files)){fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,html)}
-console.log('Generated',Object.keys(files).length-2,'name pages and updated the index and sitemap.');
+console.log('Generated',Object.keys(files).length-3,'name pages and updated the index and sitemap.');
