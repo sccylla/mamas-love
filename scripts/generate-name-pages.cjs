@@ -24,8 +24,8 @@ const build = function(namesData, pronunciationData, index, sitemap, orikiData) 
     const pos = group.indexOf(name);
     const related = [...group.slice(pos+1,pos+5), ...group.slice(Math.max(0,pos-4),pos)].slice(0,6);
     const pron = pronunciations[name.c+'|'+name.n]||name.n;
-    const title = `${name.n} ${praise?(meaning?'Oríkì praise-name meaning, pronunciation & usage':'Oríkì praise-name, pronunciation & usage'):'name meaning, pronunciation & origin'}${names.filter(n=>n.n===name.n).length>1?' ('+label(name.c)+')':''} | Mama’s Love`;
-    const description = praise?`${name.n} is a Yorùbá personal praise-name (Oríkì). ${[praise.meaning,praise.context].filter(Boolean).join(' ')}`.trim():`${name.n} is ${name.c==='English'?'an English-language':name.c==='Oriki'?'a Yorùbá Oríkì':'a '+label(name.c)} ${name.g==='unisex'?'unisex name':name.g+' name'}. ${name.m} Explore its pronunciation and download a personalised baby name card.`;
+    const title = `${name.n} ${praise?(meaning?'Oríkì praise-name meaning, pronunciation & usage':'Oríkì praise-name, pronunciation & usage'):(meaning?'name meaning, pronunciation & origin':'name, pronunciation & origin')}${names.filter(n=>n.n===name.n).length>1?' ('+label(name.c)+')':''} | Mama’s Love`;
+    const description = praise?`${name.n} is a Yorùbá personal praise-name (Oríkì). ${[praise.meaning,praise.context].filter(Boolean).join(' ')}`.trim():`${name.n} is ${name.c==='English'?'an English-language':name.c==='Oriki'?'a Yorùbá Oríkì':'a '+label(name.c)} ${name.g==='unisex'?'unisex name':name.g+' name'}. ${meaning?meaning+' ':''}Explore its pronunciation and download a personalised baby name card.`;
     files[url(name).slice(1)+'.html'] = `<!doctype html>
 <html lang="en">
 <head>

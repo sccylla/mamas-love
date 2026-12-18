@@ -148,7 +148,7 @@ Akinwumi|boy|I desire courage.
 Akinyemi|boy|Bravery befits me.
 Akinyinka|boy|Bravery surrounds me.
 Alaba|unisex|A traditional name for the child born after Idowu.
-Alabi|boy|A traditional Yoruba male praise-name; the interpretation depends on the family.
+Alabi|boy|Traditionally associated with a boy born after several girls; another interpretation connects it with purity.
 Alade|unisex|One who possesses a crown.
 Alake|girl|Someone who is cherished.
 Anjolaoluwa|unisex|We are enjoying the Lord's favour.
@@ -165,7 +165,7 @@ Anuoluwatomi|unisex|God's mercy is enough for me.
 Aramide|girl|My beloved has arrived.
 Ariyike|girl|One who deserves to be loved and cherished.
 Atinuke|girl|A child cherished from within the womb.
-Awero|girl|A traditional Yoruba female praise-name with family-specific meanings.
+Awero|girl|A child lovingly bathed and adorned.
 Ayanfe|unisex|A chosen and beloved person.
 Ayinke|girl|One praised and cherished.
 Ayo|unisex|Joy; often part of a longer name.
@@ -209,7 +209,7 @@ Bolaji|unisex|One who awakens with honour.
 Bolanle|girl|One who finds wealth at home.
 Bolarinwa|unisex|One who arrives with wealth.
 Bolatito|unisex|Honour is enough.
-Bolu|unisex|A short form found in several longer names.
+Bolu|unisex|
 Boluwatife|unisex|As God wishes.
 Bukola|unisex|Added wealth and honour.
 Bukunmi|unisex|Bless me.
@@ -376,7 +376,7 @@ Kuti|unisex|A traditional name associated with survival in the face of death.
 Ladipo|boy|Short form of Oladipupo.
 Lanre|unisex|Wealth is progressing; often short for Olanrewaju.
 Laolu|unisex|Short form of Olaoluwa.
-Lara|girl|A short form found in several longer Yorùbá names.
+Lara|girl|
 Layo|unisex|In joy; a short form of a longer name.
 Leke|boy|Above; a short form of a longer name.
 Lola|girl|Wealth or honour; a short form of a longer name.
@@ -840,7 +840,7 @@ Omoewi|girl|Child of Ewi, a lineage or community appellation linked to Ado-Ekiti
 Omolabake|girl|A child deserving to be cherished.
 
 [English]
-Aaron|boy|An ancient name with uncertain origin, often interpreted as exalted.
+Aaron|boy|Often interpreted as exalted.
 Abby|girl|A short form of Abigail.
 Abel|boy|Breath or vapour, from Hebrew.
 Abigail|girl|My father's joy.
@@ -860,9 +860,9 @@ Agatha|girl|From a Greek word for good.
 Agnes|girl|From Greek for pure or holy.
 Aileen|girl|A Scottish and Irish form used alongside Eileen.
 Ainsley|girl|From a Scottish place surname.
-Alaina|girl|A variant of Alana; interpretations vary.
-Alan|boy|A Breton name with disputed original meaning.
-Alana|girl|Feminine form related to Alan; the original meaning is disputed.
+Alaina|girl|
+Alan|boy|
+Alana|girl|
 Alaric|boy|Ruler of all, from Germanic elements.
 Alastair|boy|Scottish Gaelic form of Alexander.
 Alba|girl|Associated with dawn or the Latin word for white; also the Gaelic name of Scotland.
@@ -878,7 +878,7 @@ Alexis|girl|From Greek associated with protection or defence.
 Alfred|boy|Elf counsel.
 Alfreda|girl|Feminine form of Alfred, associated with counsel.
 Alice|girl|Of noble kind.
-Alina|girl|A name with several European origins, including a short form of Adelina.
+Alina|girl|
 Alison|girl|A medieval diminutive of Alice.
 Alistair|boy|Scottish form of Alexander.
 Allegra|girl|Cheerful and lively, from Italian.
@@ -907,28 +907,28 @@ Annette|girl|French diminutive of Anne.
 Annie|girl|Familiar short form of Ann.
 Ansel|boy|From a Germanic name associated with divine protection.
 Anthea|girl|Associated with flowers and blossoming.
-Anthony|boy|From the Roman family name Antonius; meaning uncertain.
+Anthony|boy|
 Anton|boy|A form of Anthony, from the Roman family name Antonius.
-Antonia|girl|Feminine form of the Roman family name Antonius, of uncertain original meaning.
-Apollo|boy|The name of the Greek god of music and prophecy; its older meaning is uncertain.
+Antonia|girl|
+Apollo|boy|
 April|girl|The fourth month of the year.
-Arabella|girl|A medieval name of uncertain origin, possibly related to Annabel.
-Araminta|girl|A literary English name with uncertain original meaning.
+Arabella|girl|
+Araminta|girl|
 Archer|boy|A bowman.
 Archibald|boy|Genuine and bold, from Germanic elements.
 Archie|boy|A form of Archibald: genuine and bold.
-Ariana|girl|A form related to Ariadne or Ariana, with several proposed origins.
+Ariana|girl|
 Arielle|girl|Feminine form related to Ariel, meaning lion of God.
-Arlette|girl|French name used in English; the older origin is uncertain.
-Arlo|boy|An English literary name of uncertain origin.
+Arlette|girl|
+Arlo|boy|
 Arnold|boy|Eagle power, from Germanic elements.
-Arthur|boy|An ancient name whose original meaning is uncertain.
+Arthur|boy|
 Arwen|girl|A literary name from Tolkien's invented Sindarin language, meaning noble maiden.
 Ashley|girl|Ash-tree clearing, from an English place surname.
 Aspen|girl|The aspen tree.
 Aster|girl|A star or the star-shaped flower.
 Astrid|girl|A Norse name combining divine and beautiful or beloved.
-Athena|girl|The name of the Greek goddess of wisdom; the etymology is uncertain.
+Athena|girl|
 Atlas|boy|A mythological Titan associated with bearing the heavens.
 Atticus|boy|From Attica, the region around ancient Athens.
 Aubrey|girl|From a Germanic name involving elves and power.
@@ -938,17 +938,17 @@ Augustine|boy|Related to Augustus.
 Aurora|girl|Dawn.
 Austin|boy|Medieval English form of Augustine.
 Autumn|girl|The season of falling leaves and harvest.
-Ava|girl|A name with several proposed origins; the meaning is uncertain.
+Ava|girl|
 Avery|unisex|A surname-derived name related to Alfred or Alberich.
 Azalea|girl|The flowering azalea shrub.
 Barbara|girl|From Greek for a foreigner or outsider.
 Barnaby|boy|English form of Barnabas.
-Barrett|boy|An English surname with disputed origins.
+Barrett|boy|
 Basil|boy|Royal or kingly, from Greek; also the herb.
 Beatrice|girl|One who brings happiness; associated with blessing.
 Beatrix|girl|Related to Beatrice, associated with blessing and happiness.
-Beckett|boy|A surname used as a given name; its original meaning is uncertain.
-Belinda|girl|A name of uncertain origin, established in English literature.
+Beckett|boy|
+Belinda|girl|
 Bella|girl|Beautiful; also a short form of Isabella.
 Benedict|boy|Blessed, from Latin.
 Benjamin|boy|Son of the right hand.
@@ -959,7 +959,7 @@ Beryl|girl|A mineral and gemstone.
 Beth|girl|Short form of Elizabeth or Bethany.
 Bethany|girl|From the biblical place name Bethany.
 Betsy|girl|A familiar form of Elizabeth.
-Blaise|boy|From the Roman name Blasius, of uncertain origin.
+Blaise|boy|
 Blake|unisex|An English surname with roots referring to dark or fair colouring.
 Bodhi|boy|Awakening or enlightenment, from Sanskrit.
 Bonnie|girl|Pretty; charming.
@@ -977,9 +977,9 @@ Bruce|boy|A Scottish surname of Norman place-name origin.
 Bryan|boy|Spelling variant of Brian.
 Bryony|girl|The climbing bryony plant.
 Byron|boy|An English surname associated with cowsheds.
-Cadmus|boy|A figure from Greek mythology; the older name meaning is uncertain.
+Cadmus|boy|
 Caius|boy|A variant of the Roman given name Gaius.
-Caleb|boy|Traditionally interpreted as faithful or wholehearted; origin debated.
+Caleb|boy|Traditionally interpreted as faithful or wholehearted.
 Callum|boy|Dove.
 Cameron|boy|A Scottish surname from Gaelic, traditionally associated with a crooked nose.
 Camilla|girl|Feminine form of Camillus, a Roman name associated with ceremonial attendants.
@@ -994,7 +994,7 @@ Caroline|girl|Feminine form of Charles.
 Casey|unisex|From an Irish surname associated with watchfulness.
 Casper|boy|A form of Jasper, traditionally associated with a treasurer.
 Caspian|boy|Named for the Caspian Sea.
-Cassandra|girl|A figure in Greek myth known for prophecy; the original name meaning is disputed.
+Cassandra|girl|
 Cecil|boy|From the Roman family name Caecilius.
 Cecilia|girl|From the Roman family name Caecilius.
 Cedar|unisex|The evergreen cedar tree.
@@ -1033,10 +1033,10 @@ Constance|girl|Steadfastness and constancy.
 Cora|girl|From Greek kore, meaning maiden.
 Coral|girl|From the precious marine material.
 Corbin|boy|A surname associated with a raven or crow.
-Cordelia|girl|A literary name of uncertain origin, used by Shakespeare.
-Cormac|boy|An old Irish name of disputed etymology.
+Cordelia|girl|
+Cormac|boy|
 Cosette|girl|A French literary nickname from Les Misérables.
-Cyrus|boy|An ancient Persian royal name of uncertain meaning.
+Cyrus|boy|
 Dahlia|girl|Named after the dahlia flower.
 Daisy|girl|The daisy flower.
 Dakota|unisex|From the Indigenous Dakota people's name, associated with allies.
@@ -1046,12 +1046,12 @@ Daniel|boy|God is my judge.
 Dante|boy|Short form of Durante, meaning enduring.
 Daphne|girl|Laurel tree, from Greek.
 Darius|boy|Ancient Persian royal name associated with holding goodness.
-Darren|boy|A modern name with uncertain origin.
+Darren|boy|
 David|boy|Beloved.
 Dawn|girl|The first light of day.
-Declan|boy|An Irish saint's name of uncertain meaning.
+Declan|boy|
 Delia|girl|Associated with Delos, the birthplace of Artemis in Greek mythology.
-Delilah|girl|A biblical Hebrew name with uncertain exact etymology.
+Delilah|girl|
 Della|girl|A short form of Adela, Adelaide or similar names.
 Denise|girl|Feminine form of Denis, associated with Dionysus.
 Dennis|boy|From Dionysius, associated with the Greek god Dionysus.
@@ -1080,25 +1080,25 @@ Eileen|girl|An Irish form of a Norman French name.
 Eira|girl|Snow in Welsh.
 Elaina|girl|A form related to Elaine or Elena.
 Elaine|girl|An English form of a French name related to Helen.
-Eleanor|girl|An established name whose original meaning is uncertain.
+Eleanor|girl|
 Elena|girl|A European form of Helen.
 Elijah|boy|My God is Yahweh.
 Elise|girl|French or German short form of Elizabeth.
 Eliza|girl|A form of Elizabeth: my God is an oath.
 Elizabeth|girl|My God is an oath.
-Ella|girl|A short form with several origins and meanings.
-Ellery|unisex|An English surname of uncertain origin.
+Ella|girl|
+Ellery|unisex|
 Ellie|girl|A familiar form of Eleanor, Ellen or Elizabeth.
 Elliot|unisex|A form related to Elijah.
 Elliott|boy|Variant of Elliot, historically related to Elias.
 Ellis|boy|A medieval English form related to Elias.
-Elodie|girl|French name of disputed older Germanic origin.
+Elodie|girl|
 Eloisa|girl|A form of Eloise.
-Eloise|girl|A name linked to the Germanic Helewidis; its meaning is debated.
+Eloise|girl|
 Elsa|girl|A short form of Elizabeth.
 Elsie|girl|A Scottish diminutive of Elizabeth.
 Elspeth|girl|Scottish form of Elizabeth.
-Elton|boy|An English place surname with several local origins.
+Elton|boy|
 Ember|girl|A glowing fragment of a fire.
 Emerson|unisex|A surname meaning son of Emery or Emar.
 Emilia|girl|Feminine form of the Roman family name Aemilius.
@@ -1121,9 +1121,9 @@ Eva|girl|Life.
 Evan|boy|Welsh form of John.
 Evangeline|girl|Bringer of good news or good tidings.
 Eve|girl|Life or living, from Hebrew.
-Evelyn|girl|From the name Aveline; its earlier meaning is uncertain.
+Evelyn|girl|
 Everett|boy|From a Germanic name associated with boar-like bravery.
-Ewan|boy|Scottish Gaelic name of uncertain ancient origin.
+Ewan|boy|
 Ezra|boy|Help.
 Fabian|boy|From the Roman family name Fabius.
 Faith|girl|Trust; faith.
@@ -1149,11 +1149,11 @@ Freya|girl|Lady; associated with the Norse goddess.
 Gabriel|boy|God is my strength.
 Gabriella|girl|God is my strength.
 Gail|girl|A short form of Abigail.
-Gareth|boy|A name from Arthurian legend of uncertain origin.
+Gareth|boy|
 Garrett|boy|A form of Gerard or Gerald.
 Gavin|boy|A medieval Scottish form related to Gawain.
 Gemma|girl|Gem or precious stone, from Italian.
-Genevieve|girl|An old French name of uncertain Germanic or Celtic origin.
+Genevieve|girl|
 Geoffrey|boy|A Norman name of Germanic origin, involving a peace element.
 George|boy|Farmer.
 Georgia|girl|A feminine form of George: farmer.
@@ -1177,7 +1177,7 @@ Harper|unisex|An occupational surname for a harp player.
 Harriet|girl|A feminine form of Henry: home ruler.
 Harry|boy|A form of Henry: home ruler.
 Harvey|boy|A Breton name associated with battle and worthiness.
-Hayden|boy|An English surname derived from various place-names.
+Hayden|boy|
 Hazel|girl|The hazel tree.
 Heath|boy|Open uncultivated land.
 Heather|girl|The flowering heather plant.
@@ -1192,7 +1192,7 @@ Hollis|unisex|From an English surname associated with holly trees.
 Holly|girl|The holly plant.
 Honor|girl|Integrity, respect and honour.
 Hope|girl|Hope; expectation.
-Howard|boy|An English surname of several possible origins.
+Howard|boy|
 Hubert|boy|Bright mind or spirit, from Germanic elements.
 Hugo|boy|Mind; spirit.
 Ian|boy|Scottish Gaelic form of John.
@@ -1227,7 +1227,7 @@ Jenna|girl|A modern name related to Jennifer or a form of Jenny.
 Jennifer|girl|Cornish form of Guinevere, often interpreted as fair or blessed.
 Jeremy|boy|English form of Jeremiah.
 Jerome|boy|Sacred name, from Greek.
-Jesse|boy|A biblical Hebrew name of debated meaning.
+Jesse|boy|
 Jessica|girl|A literary name introduced by Shakespeare; often linked to a Hebrew root.
 Joanna|girl|Feminine form of John, associated with divine graciousness.
 Jocelyn|girl|A medieval name of Germanic origin, historically also masculine.
@@ -1246,20 +1246,20 @@ Joy|girl|Happiness; delight.
 Joyce|girl|An English name derived from the Breton saint's name Judoc.
 Jude|boy|Praised.
 Judith|girl|Woman from Judah.
-Julia|girl|From the Roman family name Julius; earlier meaning uncertain.
+Julia|girl|
 Julian|boy|From the Roman family name Julius.
 Juliet|girl|A form of Julia.
 June|girl|The sixth month of the year.
 Justice|unisex|Fairness and the principle of doing what is right.
 Justin|boy|Just or fair, from Latin.
-Kai|boy|A name with many origins, including Hawaiian for sea.
+Kai|boy|In Hawaiian, sea.
 Karen|girl|A Danish form of Katherine.
 Karl|boy|A Germanic form of Charles.
 Kate|girl|A form of Katherine, traditionally associated with purity.
-Katherine|girl|Traditionally associated with purity; its earlier origin is uncertain.
+Katherine|girl|Traditionally associated with purity.
 Keira|girl|An Anglicised form of Irish Ciara, associated with dark hair or complexion.
 Keith|boy|A Scottish territorial surname.
-Kelly|girl|From an Irish surname with several possible origins.
+Kelly|girl|
 Kendall|unisex|From the English place-name Kendal.
 Kendra|girl|A modern feminine form associated with Kenneth or Kendrick.
 Kenneth|boy|An Anglicised form of Gaelic names associated with fire or handsome appearance.
@@ -1269,11 +1269,11 @@ Kirk|boy|From a surname meaning church.
 Kristen|girl|A form related to Christine or Christian.
 Lacey|girl|From an English surname of Norman origin.
 Lachlan|boy|A Scottish Gaelic name historically referring to a person from Scandinavia.
-Lana|girl|A name with multiple origins, including a short form of names ending in -lana.
+Lana|girl|
 Lance|boy|A name related to Lancelot and the word for a spear.
 Lane|unisex|An English surname associated with a narrow road.
 Laura|girl|Laurel.
-Lavinia|girl|A Roman legendary name with uncertain etymology.
+Lavinia|girl|
 Lawrence|boy|A form of Laurence, associated with Laurentum.
 Leander|boy|Lion-man, from Greek.
 Leanne|girl|A compound of Lee and Anne.
@@ -1312,7 +1312,7 @@ Luther|boy|A German surname-derived given name.
 Lydia|girl|A woman from Lydia, an ancient region of Anatolia.
 Lyra|girl|A lyre; also a constellation name.
 Mabel|girl|Lovable.
-Macy|girl|A surname-derived given name of uncertain original meaning.
+Macy|girl|
 Madeline|girl|English form of Magdalene, referring to Magdala.
 Madison|girl|A surname-derived name, originally a patronymic.
 Mae|girl|A form of May or Mary.
@@ -1323,15 +1323,15 @@ Malcolm|boy|Devotee of Saint Columba, from Gaelic.
 Marceline|girl|Feminine form of Marcel, related to the Roman name Marcellus.
 Marcus|boy|A Roman name traditionally linked to Mars.
 Margaret|girl|Pearl.
-Maria|girl|A form of Mary; its original meaning is debated.
+Maria|girl|
 Marianne|girl|A combined form of Mary and Anne.
 Marigold|girl|The golden marigold flower.
 Marina|girl|Of the sea, from Latin.
 Marissa|girl|A modern name related to Maris or Maria.
-Marley|unisex|From several English place surnames, often associated with clearings.
+Marley|unisex|Often associated with clearings.
 Martha|girl|Lady or mistress, from Aramaic.
 Martin|boy|From Martinus, associated with Mars.
-Mary|girl|An ancient name with several proposed meanings.
+Mary|girl|
 Mason|boy|An occupational surname for a stoneworker.
 Mathea|girl|A feminine form of Matthew or Matthias, associated with God's gift.
 Matilda|girl|Strength in battle.
@@ -1344,19 +1344,19 @@ Melanie|girl|Dark or black, from Greek.
 Melinda|girl|A modern name, possibly combining Mel with Linda.
 Melissa|girl|Honeybee, from Greek.
 Melody|girl|A musical tune.
-Melvin|boy|A Scottish surname-derived name with disputed origins.
-Meredith|girl|A Welsh name of uncertain ancient meaning.
+Melvin|boy|
+Meredith|girl|
 Mia|girl|A short form of Maria; also associated with the word mine.
 Michael|boy|Who is like God?
 Mila|girl|A Slavic short form using an element meaning dear or gracious.
-Miles|boy|A name with several proposed origins.
+Miles|boy|
 Millie|girl|A short form of names including Mildred and Millicent.
 Mirabel|girl|Admirable or wonderful, associated with Latin mirabilis.
 Miranda|girl|Worthy of admiration.
 Mitchell|boy|An English surname variant of Michael.
 Moira|girl|Anglicised Irish form of Mary.
 Molly|girl|A form of Mary.
-Monica|girl|A name of uncertain ancient origin.
+Monica|girl|
 Monroe|unisex|A Scottish surname referring to origins near the River Roe.
 Montague|boy|From a Norman place-name meaning pointed hill.
 Morgan|girl|A Welsh name possibly associated with the sea.
@@ -1367,7 +1367,7 @@ Natalie|girl|Associated with Christmas Day.
 Natasha|girl|Russian diminutive of Natalia.
 Nathan|boy|He has given.
 Nathaniel|boy|God has given.
-Neil|boy|An Anglicised Gaelic name of uncertain origin.
+Neil|boy|
 Nella|girl|A shortened form of names such as Eleanor or Antonella.
 Nelson|boy|Son of Neil or Nell.
 Nerissa|girl|A literary name associated with Greek sea nymphs.
@@ -1376,10 +1376,10 @@ Niamh|girl|Radiance or brightness, from Irish.
 Nicholas|boy|Victory of the people.
 Nicole|girl|French feminine form of Nicholas, victory of the people.
 Nigel|boy|A medieval form of a name related to Neil.
-Nina|girl|A short form found in several languages; its meaning depends on origin.
+Nina|girl|
 Noah|boy|Rest; comfort.
 Noelle|girl|Christmas, from French.
-Nola|girl|A name with several origins, sometimes a short form of Fionnuala.
+Nola|girl|
 Nolan|boy|From an Irish surname associated with a noble or renowned person.
 Nora|girl|A short form of Honora or Eleanor.
 Oakley|boy|Oak-tree clearing.
@@ -1388,14 +1388,14 @@ Octavia|girl|From Latin for eighth.
 Odette|girl|A French name related to a Germanic element for wealth.
 Odin|boy|The name of the Norse deity, associated with inspiration or frenzy.
 Olive|girl|The olive tree; associated with peace.
-Oliver|boy|Traditionally associated with the olive tree; earlier origin uncertain.
+Oliver|boy|Traditionally associated with the olive tree.
 Olivia|girl|Associated with the olive tree.
 Onyx|unisex|A dark or banded variety of chalcedony.
-Oona|girl|An English spelling of Irish Úna, with debated original meaning.
+Oona|girl|
 Ophelia|girl|Help; assistance.
 Orion|boy|A hunter in Greek mythology and a constellation.
 Orson|boy|Bear cub, from Norman French.
-Oscar|boy|An established name with Irish and Germanic interpretations.
+Oscar|boy|
 Oswald|boy|Divine power, from Old English.
 Otis|boy|A surname derived from a form of Otto.
 Otto|boy|From a Germanic element associated with wealth.
@@ -1405,8 +1405,8 @@ Parker|boy|An occupational surname for a park keeper.
 Patricia|girl|Feminine form of Patrick, associated with noble birth.
 Patrick|boy|Nobleman or patrician.
 Pearl|girl|The gemstone produced by certain molluscs.
-Penelope|girl|An ancient Greek name whose original meaning is uncertain.
-Percival|boy|An Arthurian name of uncertain origin, traditionally linked with piercing a valley.
+Penelope|girl|
+Percival|boy|Traditionally linked with piercing a valley.
 Peregrine|boy|Traveller or pilgrim, from Latin peregrinus.
 Peter|boy|Rock; stone.
 Petra|girl|Rock or stone, feminine form of Peter.
@@ -1456,7 +1456,7 @@ Rose|girl|The rose flower.
 Rosemary|girl|The fragrant herb, or a compound of Rose and Mary.
 Rosie|girl|A familiar form of Rose.
 Rowan|boy|Associated with the rowan tree or an Irish surname.
-Rowena|girl|A legendary and literary name of uncertain origin.
+Rowena|girl|
 Ruby|girl|The red gemstone.
 Rupert|boy|German form of Robert.
 Russell|boy|From a Norman surname associated with reddish hair.
@@ -1477,7 +1477,7 @@ Serena|girl|Calm, clear or tranquil.
 Seth|boy|A biblical Hebrew name associated with appointment.
 Seymour|boy|A Norman place surname.
 Sharon|girl|A biblical place-name referring to a plain.
-Shiloh|unisex|A biblical place-name with disputed etymology.
+Shiloh|unisex|
 Sienna|girl|Named after the reddish-brown pigment and the Italian city.
 Sierra|girl|Mountain range, from Spanish.
 Silas|boy|A biblical name possibly related to Silvanus.
@@ -1498,7 +1498,7 @@ Stephanie|girl|Feminine form of Stephen, meaning crown.
 Stephen|boy|Crown or wreath, from Greek.
 Sterling|boy|A surname and word associated with high quality or silver currency.
 Stuart|boy|From an occupational surname meaning steward.
-Sullivan|boy|An Irish surname of debated meaning, often associated with dark eyes.
+Sullivan|boy|Often associated with dark eyes.
 Summer|girl|The summer season.
 Susan|girl|Lily, related to the Hebrew name Shoshannah.
 Sylvia|girl|Of the forest.
@@ -1510,12 +1510,12 @@ Tate|boy|A surname-derived name, possibly related to an Old Norse name meaning c
 Taylor|unisex|An occupational surname for a maker of clothes.
 Terrence|boy|From the Roman family name Terentius.
 Tessa|girl|A short form of Theresa.
-Thaddeus|boy|A biblical name of uncertain original meaning.
+Thaddeus|boy|
 Thalia|girl|Blooming or flourishing, from Greek.
 Thea|girl|Goddess; also a short form of longer names.
 Theodora|girl|Gift of God.
 Theodore|boy|Gift of God.
-Theresa|girl|A name of uncertain Greek origin.
+Theresa|girl|
 Thomas|boy|Twin.
 Tiffany|girl|From Theophania, meaning manifestation of God.
 Timothy|boy|Honouring God, from Greek.
@@ -1559,8 +1559,8 @@ Yvette|girl|French feminine form of Yves, associated with the yew tree.
 Yvonne|girl|French feminine form of Yvon.
 Zachariah|boy|The Lord remembers.
 Zachary|boy|God has remembered.
-Zane|boy|An English surname-derived name of uncertain origin.
-Zara|girl|A name with multiple origins, including forms related to Zahra.
+Zane|boy|
+Zara|girl|
 Zelda|girl|Short form of Griselda.
 Zephyr|boy|The west wind, from Greek.
 Zoe|girl|Life.
@@ -1590,7 +1590,7 @@ Eliana|girl|My God has answered.
 Eliezer|boy|My God is help.
 Elisheva|girl|My God is an oath.
 Eliyahu|boy|My God is Yahweh.
-Esther|girl|Often linked to a Persian word for star; origin debated.
+Esther|girl|Often linked to a Persian word for star.
 Ezekiel|boy|God strengthens.
 Gideon|boy|One who cuts down.
 Hadassah|girl|Myrtle.
@@ -1598,14 +1598,14 @@ Hannah|girl|Grace; favour.
 Ilan|boy|Tree.
 Immanuel|boy|God is with us.
 Itamar|boy|Island of palms.
-Leah|girl|An ancient name whose original meaning is uncertain.
+Leah|girl|
 Lev|boy|Heart in Hebrew; a separate name means lion in Slavic languages.
 Lior|unisex|My light.
 Liora|girl|My light.
 Malachi|boy|My messenger.
-Maya|girl|A name with several origins; in modern Hebrew often linked to water.
+Maya|girl|In modern Hebrew often linked to water.
 Micah|boy|Who is like God?
-Miriam|girl|An ancient name with several proposed meanings.
+Miriam|girl|
 Moshe|boy|Traditionally associated with being drawn out of water.
 Naomi|girl|Pleasantness.
 Natan|boy|He has given.
@@ -1615,7 +1615,7 @@ Oren|boy|Pine tree.
 Orli|girl|My light.
 Rachel|girl|Ewe.
 Raphael|boy|God has healed.
-Rebecca|girl|Traditionally associated with binding or joining; origin debated.
+Rebecca|girl|Traditionally associated with binding or joining.
 Rivka|girl|The Hebrew form of Rebecca.
 Ruth|girl|Friendship; companionship.
 Sarah|girl|Princess.
@@ -1657,7 +1657,7 @@ Aziza|girl|Dear; powerful.
 Basma|girl|Smile.
 Bilal|boy|Associated with moisture and refreshment.
 Bushra|girl|Good news.
-Dalia|girl|A vine; meaning varies with language and spelling.
+Dalia|girl|A vine.
 Dua|girl|Prayer; supplication.
 Fahad|boy|Leopard.
 Faisal|boy|One who distinguishes or judges.
@@ -1668,15 +1668,15 @@ Fatima|girl|One who abstains; traditionally associated with weaning.
 Habiba|girl|Beloved.
 Hafsa|girl|Young lioness.
 Hamza|boy|Traditionally associated with strength and a lion.
-Hana|girl|Happiness in Arabic; other origins have different meanings.
+Hana|girl|Happiness in Arabic.
 Hanan|unisex|Compassion; tenderness.
-Harun|boy|The Arabic form of Aaron; original meaning uncertain.
+Harun|boy|
 Hasan|boy|Good; handsome.
 Hassan|boy|A common spelling associated with goodness or beauty.
 Hiba|girl|Gift.
 Husayn|boy|A diminutive of Hasan: good; handsome.
 Ibrahim|boy|Father of a multitude.
-Idris|boy|A prophetic name whose original meaning is uncertain.
+Idris|boy|
 Ilyas|boy|The Arabic form of Elijah: my God is Yahweh.
 Iman|unisex|Faith.
 Imran|boy|Prosperity; an inhabited place.
@@ -1689,15 +1689,15 @@ Khadija|girl|Traditionally associated with a child born early.
 Khalid|boy|Lasting; enduring.
 Layla|girl|Night.
 Lina|girl|Tender; also associated with a type of palm.
-Luqman|boy|A Quranic name whose original meaning is uncertain.
+Luqman|boy|
 Mahmud|boy|Praised.
 Malik|boy|King; owner.
 Mansur|boy|Victorious; supported.
-Mariam|girl|An Arabic form of Maryam; original meaning debated.
-Maryam|girl|An ancient name whose original meaning is debated.
+Mariam|girl|
+Maryam|girl|
 Muhammad|boy|Praised; praiseworthy.
 Muna|girl|Wishes; desires.
-Musa|boy|The Arabic form of Moses; original origin debated.
+Musa|boy|
 Mustafa|boy|Chosen.
 Nabil|boy|Noble.
 Nadia|girl|Tender or generous in Arabic; a separate Slavic name means hope.
@@ -1733,7 +1733,7 @@ Umar|boy|Flourishing; long-lived.
 Usman|boy|A spelling of Uthman, an early Arabic name.
 Waleed|boy|Newborn child.
 Yahya|boy|The Arabic form of John, associated with God's grace.
-Yasin|boy|From the opening letters of a Quranic chapter; literal meaning is uncertain.
+Yasin|boy|
 Yasmin|girl|Jasmine.
 Yusuf|boy|God will add.
 Zahra|girl|Radiant; flowering, depending on Arabic spelling.

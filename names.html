@@ -87,7 +87,7 @@
       </div>
       <div class="cat-tabs" id="catTabs"></div>
       <div class="card-preferences"><label>Card colour<select id="cardTheme"><option value="plum">Orchid garden</option><option value="rose">Rose bouquet</option><option value="sage">Sage blossoms</option></select></label><p>Pronunciation included. Pick a colour and download.</p></div>
-      <div class="results-head"><div><h2 id="resultsTitle">Names with meaning</h2><p id="nameResultCount" class="name-result-count" role="status" aria-live="polite"></p></div><p>♡ Save a favourite · Style your name card</p></div>
+      <div class="results-head"><div><h2 id="resultsTitle">Baby names</h2><p id="nameResultCount" class="name-result-count" role="status" aria-live="polite"></p></div><p>♡ Save a favourite · Style your name card</p></div>
       <div class="name-grid" id="nameGrid"></div>
       <div class="load-more-wrap"><button class="load-more" id="loadMore">Load more names</button></div>
       <div class="hint" id="originNote"></div>
@@ -127,7 +127,7 @@
   <p class="studio-export">Big lettering. Pronunciation included.<br>1800 × 1350 PNG, ready to share.</p><button id="studioDownload" class="studio-download" type="submit">Download name card ↓</button><p id="studioStatus" class="studio-status" role="status" aria-live="polite"></p></form></div>
 </dialog>
 <div class="download-toast" id="toast">Name card downloaded</div>
-<script src="assets/names-data.js?v=oriki-3"></script>
+<script src="assets/names-data.js?v=meaning-cleanup-1"></script>
 <script src="assets/oriki-details.js?v=2"></script>
 <script src="assets/name-pronunciation-data.js?v=oriki-2"></script>
 <script src="assets/name-pronunciations.js?v=auto-pron-1"></script>
@@ -180,13 +180,13 @@ function render(){
   const list=names.filter(x=>(gender==='all'||x.g===gender||x.g==='unisex')&&matchesCategory(x,category)&&(!query||normalizeName(x.n+' '+x.m+' '+x.c+' '+(praiseFor(x)?.meaning||'')+' '+(isOriki(x)?'oriki eulogy praise':'')).includes(query)));
   const shown=list.slice(0,visible);
   grid.innerHTML=shown.map(card).join('')||'<div class="empty">No names match that search yet.</div>';
-  title.textContent=category==='Yoruba'?'Yorùbá names':category==='Oriki'?'Yorùbá Oríkì':category==='All'?'Names with meaning':category+' names';
+  title.textContent=category==='Yoruba'?'Yorùbá names':category==='Oriki'?'Yorùbá Oríkì':category==='All'?'Baby names':category+' names';
   document.getElementById('nameResultCount').textContent=`Showing ${shown.length} of ${list.length} names${gender==='all'?'':gender==='girl'?' · Girls & unisex':' · Boys & unisex'}`;
   document.getElementById('loadMore').textContent=`Show ${Math.min(60,list.length-shown.length)} more names ↓`;
   document.getElementById('loadMore').hidden = shown.length >= list.length;
   document.getElementById('originNote').innerHTML = category==='Oriki'
-    ? '<b>About Oríkì:</b> Explore personal praise-names (orúkọ-oríkì), traditionally used to honour, encourage and cherish a person. Open a name to see its traditional meaning and cultural use. Family praise poetry may have a deeper lineage-specific interpretation.'
-    : 'Meanings are common interpretations and can vary with tone, spelling and family tradition. Short forms are labelled. Open any card for its meaning, pronunciation and download options.';
+    ? '<b>About Oríkì:</b> Explore personal praise-names (orúkọ-oríkì), traditionally used to honour, encourage and cherish a person. Open a name for its pronunciation and available traditional meanings. Family praise poetry may have a deeper lineage-specific interpretation.'
+    : 'Meanings are common interpretations and can vary with tone, spelling and family tradition. Short forms are labelled. Open any card for pronunciation and download options, with meanings where available.';
 }
 function renderFavs(){const list=names.filter(x=>favs.includes(key(x)));document.getElementById('favoritesGrid').innerHTML=list.length?list.map(card).join(''):'<div class="empty">Your saved names will appear here.</div>'}
 function toast(msg){const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show'); clearTimeout(window.__toastTimer); window.__toastTimer=setTimeout(()=>el.classList.remove('show'),1800)}
