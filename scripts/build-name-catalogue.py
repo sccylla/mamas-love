@@ -14,7 +14,7 @@ for number, raw in enumerate((root / 'data/curated-names.txt').read_text().split
         continue
     name, gender, meaning = [part.strip() for part in line.split('|')]
     key = (category, unicodedata.normalize('NFC', name).casefold())
-    if category not in {'Yoruba','Oriki','English','Hebrew','Islamic'} or gender not in {'girl','boy','unisex'} or not meaning or key in seen:
+    if category not in {'Yoruba','Oriki','English','Hebrew','Islamic'} or gender not in {'girl','boy','unisex'} or (not meaning and category != 'Oriki') or key in seen:
         raise ValueError(f'Invalid or duplicate entry on line {number}: {line}')
     seen.add(key)
     entries.append({'n':name,'g':gender,'c':category,'m':meaning})

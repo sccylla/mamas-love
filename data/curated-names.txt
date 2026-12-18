@@ -757,16 +757,16 @@ Abegbe|girl|A child the family earnestly wished to carry.
 Abeje|girl|One who is persuaded to respond.
 Abeke|girl|One whose care is sought; a cherished child.
 Abemu|girl|Someone sought and chosen after pleading.
-Abeo|girl|A traditional feminine Oríkì with an uncertain literal meaning.
-Abepe|girl|A recorded feminine eulogy name with uncertain literal translation.
-Adeyi|boy|An established masculine praise-name; its precise interpretation is uncertain without the family's usage.
+Abeo|girl|
+Abepe|girl|
+Adeyi|boy|
 Adio|boy|One fortified to remain standing.
-Adiya|girl|A recorded feminine praise-name with uncertain literal interpretation.
+Adiya|girl|
 Adubi|girl|A child whose birth required a struggle.
 Adufe|girl|A beloved child for whom people vie to show affection.
 Adugbe|girl|A child people are eager to carry and care for.
 Aduke|girl|One people compete to cherish.
-Agana|boy|A historical masculine Oríkì whose literal interpretation is not securely established.
+Agana|boy|
 Agbeke|girl|A child lifted into the arms for tender care.
 Ajabi|boy|One whose birth followed a struggle.
 Ajadi|boy|A fighter who holds back opposition or brings a struggle to a close.
@@ -781,7 +781,7 @@ Ajasa|boy|A traditional name associated with struggle and retreat.
 Ajike|girl|A child welcomed into each morning with affection.
 Ajiun|girl|A child whose presence inspires celebration on waking.
 Ajoke|girl|One cherished by all.
-Ajoro|girl|A recorded feminine personal praise-name; a dependable literal translation is not established.
+Ajoro|girl|
 Akanbi|boy|One deliberately brought into the world.
 Akande|boy|A child whose arrival was purposeful and eagerly awaited.
 Akangbe|boy|One deliberately lifted and carried.
@@ -790,9 +790,9 @@ Akanke|girl|A child singled out for special affection.
 Akanmu|boy|The child deliberately selected and held.
 Akanni|boy|One who is special to have.
 Akano|boy|One chosen to come and establish a place.
-Akanpe|girl|A recorded feminine Oríkì with uncertain specific meaning.
-Akanwo|boy|A recorded masculine praise-name whose precise gloss is uncertain.
-Akawo|boy|A historical male attributive name; its specific translation is not established here.
+Akanpe|girl|
+Akanwo|boy|
+Akawo|boy|
 Akoni|boy|A brave one; a champion.
 Akunyun|boy|One who moves about energetically, likened to a buzzing creature.
 Alagbe|boy|A child who survived to be carried in the arms.
@@ -805,14 +805,14 @@ Amofe|boy|A person known and loved.
 Amoke|girl|One known and cherished.
 Amoo|boy|One whose acquaintance brings joy, or who is known and encouraged to remain.
 Amope|girl|One whose association brings benefit and fulfilment.
-Amori|boy|A traditional masculine Oríkì whose exact gloss varies.
-Amosa|unisex|A traditional personal praise-name with differing family interpretations.
+Amori|boy|
+Amosa|unisex|
 Anike|girl|One born to be cherished.
 Apeke|girl|A child called into the world to be cherished.
 Apinke|girl|A child whose care and affection are shared among many.
-Aponke|girl|A traditional feminine praise-name with a meaning that is not securely established.
+Aponke|girl|
 Aremu|boy|A child received after coaxing or soothing.
-Areo|boy|A recorded traditional male praise-name with uncertain literal interpretation.
+Areo|boy|
 Arike|girl|One cherished on sight.
 Ariyo|unisex|A child whose sight makes people rejoice.
 Asabi|girl|One specially chosen to be born.
@@ -825,7 +825,7 @@ Asunke|girl|A child cherished even through the hours of sleep.
 Atanda|unisex|A child created to brighten the world.
 Atoke|girl|Someone deserving of loving attention.
 Atunke|girl|A child who will be cherished again and again.
-Awebi|girl|A recorded female praise-name whose literal gloss is uncertain.
+Awebi|girl|
 Aweda|boy|A traditional masculine praise-name; some readings associate it with being without fault.
 Aweni|girl|A child lovingly bathed and received.
 Ayinde|boy|One whose arrival is praised.

@@ -19,12 +19,13 @@ const build = function(namesData, pronunciationData, index, sitemap, orikiData) 
   const groups = [...new Set(names.map(n=>n.c))];
   for (const name of names) {
     const praise = detail(name);
+    const meaning = praise?praise.meaning:name.m;
     const group = names.filter(n=>praise?isOriki(n):n.c===name.c);
     const pos = group.indexOf(name);
     const related = [...group.slice(pos+1,pos+5), ...group.slice(Math.max(0,pos-4),pos)].slice(0,6);
     const pron = pronunciations[name.c+'|'+name.n]||name.n;
-    const title = `${name.n} ${praise?'Oríkì praise-name meaning, pronunciation & usage':'name meaning, pronunciation & origin'}${names.filter(n=>n.n===name.n).length>1?' ('+label(name.c)+')':''} | Mama’s Love`;
-    const description = praise?`${name.n} is a Yorùbá personal praise-name (Oríkì). ${praise.meaning} ${praise.context}`:`${name.n} is ${name.c==='English'?'an English-language':name.c==='Oriki'?'a Yorùbá Oríkì':'a '+label(name.c)} ${name.g==='unisex'?'unisex name':name.g+' name'}. ${name.m} Explore its pronunciation and download a personalised baby name card.`;
+    const title = `${name.n} ${praise?(meaning?'Oríkì praise-name meaning, pronunciation & usage':'Oríkì praise-name, pronunciation & usage'):'name meaning, pronunciation & origin'}${names.filter(n=>n.n===name.n).length>1?' ('+label(name.c)+')':''} | Mama’s Love`;
+    const description = praise?`${name.n} is a Yorùbá personal praise-name (Oríkì). ${[praise.meaning,praise.context].filter(Boolean).join(' ')}`.trim():`${name.n} is ${name.c==='English'?'an English-language':name.c==='Oriki'?'a Yorùbá Oríkì':'a '+label(name.c)} ${name.g==='unisex'?'unisex name':name.g+' name'}. ${name.m} Explore its pronunciation and download a personalised baby name card.`;
     files[url(name).slice(1)+'.html'] = `<!doctype html>
 <html lang="en">
 <head>
@@ -50,25 +51,25 @@ const build = function(namesData, pronunciationData, index, sitemap, orikiData) 
 <link rel="stylesheet" href="/assets/name-detail.css?v=1">
 <script src="/assets/navigation.js?v=copy-3" defer></script>
 <script src="/assets/site-footer.js?v=copy-3" defer></script>
-<script src="/assets/name-card.js?v=auto-pron-1" defer></script>
+<script src="/assets/name-card.js?v=${meaning?'auto-pron-1':'no-meaning-1'}" defer></script>
 <script src="/assets/name-detail.js?v=1" defer></script>
 <script src="/assets/social.js?v=facebook-2" defer></script>
 </head>
 <body>
-<main id="main" class="name-detail" data-name="${esc(name.n)}" data-gender="${esc(name.g)}" data-category="${esc(name.c)}" data-meaning="${esc(praise?praise.meaning:name.m)}" data-pronunciation="${esc(pron)}">
+<main id="main" class="name-detail" data-name="${esc(name.n)}" data-gender="${esc(name.g)}" data-category="${esc(name.c)}" data-meaning="${esc(meaning)}" data-pronunciation="${esc(pron)}">
 <nav class="name-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/names">Baby names</a> › <a href="/names#origin-${slug(praise?'Oriki':name.c)}">${esc(praise?'Yorùbá Oríkì':label(name.c))}</a> › <span>${esc(name.n)}</span></nav>
 <div class="name-detail-grid">
 <section class="name-detail-info">
 <span class="name-detail-origin">${esc(praise?'Yorùbá Oríkì':label(name.c))} · ${gender(name.g)}</span>
 <h1>${esc(name.n)}</h1>
-<dl><dt>${praise?'Oríkì meaning':'Name meaning'}</dt><dd>${esc(praise?praise.meaning:name.m)}</dd>${praise&&praise.spelling?`<dt>Yorùbá spelling</dt><dd lang="yo">${esc(praise.spelling)}</dd>`:''}<dt>Pronunciation</dt><dd>${esc(pron)}</dd><dt>Name collection</dt><dd>${esc(praise?'Yorùbá Oríkì':name.c==='English'?'English-language usage':label(name.c))}</dd><dt>Usage</dt><dd>${gender(name.g)}</dd></dl>
-${praise?`<section class="oriki-description"><h2>Meaning and traditional use</h2><p>${esc(praise.context)}</p><p>This is an individual praise-name (orúkọ-oríkì). Lineage praise poetry may add further detail specific to the family.</p></section>\n`:''}<p class="name-detail-note">Pronunciation is an approximate guide. Meanings may vary with spelling, language and family tradition.${praise?' Oríkì praise-names may carry additional lineage meaning.':''}</p>
+<dl>${meaning?`<dt>${praise?'Oríkì meaning':'Name meaning'}</dt><dd>${esc(meaning)}</dd>`:''}${praise&&praise.spelling?`<dt>Yorùbá spelling</dt><dd lang="yo">${esc(praise.spelling)}</dd>`:''}<dt>Pronunciation</dt><dd>${esc(pron)}</dd><dt>Name collection</dt><dd>${esc(praise?'Yorùbá Oríkì':name.c==='English'?'English-language usage':label(name.c))}</dd><dt>Usage</dt><dd>${gender(name.g)}</dd></dl>
+${praise&&praise.context?`<section class="oriki-description"><h2>Meaning and traditional use</h2><p>${esc(praise.context)}</p><p>This is an individual praise-name (orúkọ-oríkì). Lineage praise poetry may add further detail specific to the family.</p></section>\n`:''}<p class="name-detail-note">Pronunciation is an approximate guide. Meanings may vary with spelling, language and family tradition.${praise?' Oríkì praise-names may carry additional lineage meaning.':''}</p>
 <button id="saveName" type="button" class="name-detail-button" aria-pressed="false">♡ Save name</button>
 <a class="name-detail-back" href="/names#nameFinder">Browse all baby names</a>
 </section>
 <section class="name-detail-preview" aria-labelledby="cardHeading"><h2 id="cardHeading">Your ${esc(name.n)} name card</h2><canvas id="detailCanvas" width="1800" height="1350" role="img" aria-label="${esc(name.n)} name card preview"></canvas><label for="detailTheme">Card colour</label><select id="detailTheme"><option value="plum">Orchid garden</option><option value="rose">Rose bouquet</option><option value="sage">Sage blossoms</option></select><button class="name-detail-button" id="detailDownload" type="button" disabled>Download name card ↓</button><p id="detailStatus" role="status" aria-live="polite">Preparing preview…</p></section>
 </div>
-<section class="name-detail-related"><h2>More ${esc(praise?'Yorùbá Oríkì':label(name.c))} names</h2><ul>${related.map(n=>`<li><a href="${url(n)}"><strong>${esc(n.n)}</strong><span>${esc(praise&&detail(n)?detail(n).meaning:n.m)}</span></a></li>`).join('')}</ul></section>
+<section class="name-detail-related"><h2>More ${esc(praise?'Yorùbá Oríkì':label(name.c))} names</h2><ul>${related.map(n=>`<li><a href="${url(n)}"><strong>${esc(n.n)}</strong>${(praise&&detail(n)?detail(n).meaning:n.m)?`<span>${esc(praise&&detail(n)?detail(n).meaning:n.m)}</span>`:''}</a></li>`).join('')}</ul></section>
 </main>
 <footer><p>Mama’s Love · <a href="/names">Baby names and meanings</a></p></footer>
 </body>

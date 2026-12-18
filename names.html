@@ -127,11 +127,11 @@
   <p class="studio-export">Big lettering. Pronunciation included.<br>1800 × 1350 PNG, ready to share.</p><button id="studioDownload" class="studio-download" type="submit">Download name card ↓</button><p id="studioStatus" class="studio-status" role="status" aria-live="polite"></p></form></div>
 </dialog>
 <div class="download-toast" id="toast">Name card downloaded</div>
-<script src="assets/names-data.js?v=oriki-2"></script>
-<script src="assets/oriki-details.js?v=1"></script>
+<script src="assets/names-data.js?v=oriki-3"></script>
+<script src="assets/oriki-details.js?v=2"></script>
 <script src="assets/name-pronunciation-data.js?v=oriki-2"></script>
 <script src="assets/name-pronunciations.js?v=auto-pron-1"></script>
-<script src="assets/name-card.js?v=auto-pron-1"></script>
+<script src="assets/name-card.js?v=no-meaning-1"></script>
 <script>
 const fallbackNames = [
   {n:'Ariella',g:'girl',c:'Hebrew',m:'Lion of God.'},
@@ -151,7 +151,7 @@ const matchesCategory=(x,c)=>c==='All'||(c==='Oriki'?isOriki(x):x.c===c);
 const categories=['All','Yoruba','Oriki','English','Hebrew','Islamic'];
 let gender='all', category='All', query='', visible=60;
 const normalizeName=value=>String(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-document.getElementById('nameCollectionStats').innerHTML=`<span><strong>${names.filter(name=>name.c==='Yoruba').length}</strong> Yorùbá names</span><span><strong>${names.filter(isOriki).length}</strong> Oríkì names</span><span><strong>${names.filter(name=>name.c==='English').length}</strong> English-language names</span><span>Meanings & pronunciation included</span>`;
+document.getElementById('nameCollectionStats').innerHTML=`<span><strong>${names.filter(name=>name.c==='Yoruba').length}</strong> Yorùbá names</span><span><strong>${names.filter(isOriki).length}</strong> Oríkì names</span><span><strong>${names.filter(name=>name.c==='English').length}</strong> English-language names</span><span>Pronunciation included</span>`;
 const grid=document.getElementById('nameGrid'), title=document.getElementById('resultsTitle'), tabs=document.getElementById('catTabs'), search=document.getElementById('search');
 let favs=[];try{const saved=JSON.parse(localStorage.getItem('mamasNameFavs')||'[]');if(Array.isArray(saved))favs=saved;}catch{}
 const escapeName=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
@@ -175,7 +175,7 @@ function key(x){return x.n+'|'+x.g+'|'+x.c}
 function toggleFav(k){favs=favs.includes(k)?favs.filter(x=>x!==k):[...favs,k];try{localStorage.setItem('mamasNameFavs',JSON.stringify(favs))}catch{}render();renderFavs()}
 function pronunciationFor(name){return window.MamasPronunciation.suggest(name)}
 function nameURL(x){return '/baby-names/'+escapeFilename(x.c)+'/'+escapeFilename(x.n)}
-function card(x){const k=key(x),saved=favs.includes(k),spoken=pronunciationFor(x);return `<article class="name-card"><button type="button" class="fav ${saved?'active':''}" data-save="${escapeName(k)}" aria-label="${saved?'Remove':'Save'} ${escapeName(x.n)}${saved?' from favourites':''}" aria-pressed="${saved}">♥</button><a class="name-download" href="${nameURL(x)}" aria-label="View ${escapeName(x.n)} meaning and pronunciation"><span class="type">${escapeName((x.c==='Oriki'||category==='Oriki'&&isOriki(x))?'Yorùbá Oríkì':x.c==='Yoruba'?'Yorùbá':x.c)}</span><strong class="name">${escapeName(x.n)}</strong><span class="name-spoken">${escapeName(spoken)}</span><span class="meaning">${escapeName(category==='Oriki'&&praiseFor(x)?praiseFor(x).meaning:x.m)}</span><span class="download-label">View name & meaning →</span></a><button type="button" class="quick-name-download" data-download="${escapeName(k)}">Style & download card ↓</button></article>`}
+function card(x){const k=key(x),saved=favs.includes(k),spoken=pronunciationFor(x),meaning=category==='Oriki'&&praiseFor(x)?praiseFor(x).meaning:x.m;return `<article class="name-card"><button type="button" class="fav ${saved?'active':''}" data-save="${escapeName(k)}" aria-label="${saved?'Remove':'Save'} ${escapeName(x.n)}${saved?' from favourites':''}" aria-pressed="${saved}">♥</button><a class="name-download" href="${nameURL(x)}" aria-label="View ${escapeName(x.n)}${meaning?' meaning and':''} pronunciation"><span class="type">${escapeName((x.c==='Oriki'||category==='Oriki'&&isOriki(x))?'Yorùbá Oríkì':x.c==='Yoruba'?'Yorùbá':x.c)}</span><strong class="name">${escapeName(x.n)}</strong><span class="name-spoken">${escapeName(spoken)}</span>${meaning?`<span class="meaning">${escapeName(meaning)}</span>`:''}<span class="download-label">${meaning?'View name & meaning →':'View name →'}</span></a><button type="button" class="quick-name-download" data-download="${escapeName(k)}">Style & download card ↓</button></article>`}
 function render(){
   const list=names.filter(x=>(gender==='all'||x.g===gender||x.g==='unisex')&&matchesCategory(x,category)&&(!query||normalizeName(x.n+' '+x.m+' '+x.c+' '+(praiseFor(x)?.meaning||'')+' '+(isOriki(x)?'oriki eulogy praise':'')).includes(query)));
   const shown=list.slice(0,visible);

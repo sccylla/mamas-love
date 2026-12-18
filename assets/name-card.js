@@ -65,9 +65,11 @@
     if(spoken.length>1&&pronunciationSize>54){pronunciationSize=54;ctx.font=`650 ${pronunciationSize}px NameCardSans,Arial,sans-serif`;spoken=wrap(ctx,pronunciation,1095);}
     ctx.fillStyle=theme.ink;const step=pronunciationSize*1.16,first=830-(spoken.length-1)*step/2+pronunciationSize*.34;
     spoken.forEach((line,index)=>ctx.fillText(line,445,first+index*step));
+    if (name.m && name.m.trim()) {
     ctx.font='800 29px NameCardSans,Arial,sans-serif';ctx.fillText('WHAT IT MEANS',236,978);
     let meaningSize=90,meaning;do{ctx.font=`550 ${meaningSize}px NameCardSans,Arial,sans-serif`;meaning=wrap(ctx,name.m,1328);if((meaning.length<=3&&(meaning.length-1)*meaningSize*1.2+meaningSize*.25<=140)||meaningSize<=32)break;meaningSize-=2}while(true);
     meaning.forEach((line,index)=>ctx.fillText(line,232,1060+index*meaningSize*1.2));
+    }
     ctx.fillStyle='#fff3ec';ctx.font='600 32px NameCardSans,Arial,sans-serif';ctx.textAlign='center';ctx.fillText('mamaslove.ng',900,1302);
     return canvas;
   }
