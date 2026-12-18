@@ -19,7 +19,7 @@ const build = function(namesData, pronunciationData, index, sitemap) {
     const related = [...group.slice(pos+1,pos+5), ...group.slice(Math.max(0,pos-4),pos)].slice(0,6);
     const pron = pronunciations[name.c+'|'+name.n]||name.n;
     const title = `${name.n} name meaning, pronunciation & origin${names.filter(n=>n.n===name.n).length>1?' ('+label(name.c)+')':''} | Mama’s Love`;
-    const description = `${name.n} is a ${label(name.c)} ${name.g==='unisex'?'unisex name':name.g+' name'}. ${name.m} Explore its pronunciation and download a personalised baby name card.`;
+    const description = `${name.n} is ${name.c==='English'?'an English-language':name.c==='Oriki'?'a Yorùbá Oríkì':'a '+label(name.c)} ${name.g==='unisex'?'unisex name':name.g+' name'}. ${name.m} Explore its pronunciation and download a personalised baby name card.`;
     files[url(name).slice(1)+'.html'] = `<!doctype html>
 <html lang="en">
 <head>
@@ -56,7 +56,7 @@ const build = function(namesData, pronunciationData, index, sitemap) {
 <section class="name-detail-info">
 <span class="name-detail-origin">${esc(label(name.c))} · ${gender(name.g)}</span>
 <h1>${esc(name.n)}</h1>
-<dl><dt>Name meaning</dt><dd>${esc(name.m)}</dd><dt>Pronunciation</dt><dd>${esc(pron)}</dd><dt>Language or tradition</dt><dd>${esc(label(name.c))}</dd><dt>Usage</dt><dd>${gender(name.g)}</dd></dl>
+<dl><dt>Name meaning</dt><dd>${esc(name.m)}</dd><dt>Pronunciation</dt><dd>${esc(pron)}</dd><dt>Name collection</dt><dd>${esc(name.c==='English'?'English-language usage':label(name.c))}</dd><dt>Usage</dt><dd>${gender(name.g)}</dd></dl>
 <p class="name-detail-note">Pronunciation is an approximate guide. Meanings may vary with spelling, language and family tradition.${name.c==='Oriki'?' Oríkì praise-names may carry additional lineage meaning.':''}</p>
 <button id="saveName" type="button" class="name-detail-button" aria-pressed="false">♡ Save name</button>
 <a class="name-detail-back" href="/names#nameFinder">Browse all baby names</a>

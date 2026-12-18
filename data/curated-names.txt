@@ -1,16 +1,30 @@
 # Format: name | gender (girl, boy, unisex) | common meaning or interpretation
-# These are reading-friendly glosses, not claims of a single etymology or tone pattern.
+# These are reading-friendly glosses, with variable etymology or tone patterns noted where applicable.
+# English includes names used in English-speaking communities, regardless of original language.
 [Yoruba]
 Abayomi|unisex|Born to bring me joy.
+Abeni|girl|A child sought through prayers and received.
+Abiade|unisex|Born into royalty.
 Abidemi|unisex|Born while a parent was away.
+Abike|girl|A child born to be cherished.
 Abimbola|unisex|Born into wealth and honour.
 Abiodun|unisex|Born during a festival or celebration.
 Abiola|unisex|Born into honour and prosperity.
 Abiona|unisex|Born on a journey.
+Abioye|unisex|Born into a family of title and honour.
 Abisola|girl|Born into wealth and comfort.
 Abisoye|unisex|Born into a position of honour.
 Abosede|girl|Born at the start of the week.
 Aboyade|unisex|One who arrived with a crown.
+Ade|unisex|Crown or royalty; also a short form of compound names.
+Adebanjo|boy|The crown joins in celebration.
+Adebayo|unisex|Royalty has come to share in joy.
+Adebimpe|girl|The crown has borne a complete child.
+Adebisi|unisex|The crown has multiplied.
+Adebola|unisex|Royalty encounters prosperity and honour.
+Adebowale|unisex|Royalty has returned home.
+Adebukola|unisex|The crown has added to honour.
+Adebunmi|unisex|The crown has given me a gift.
 Adedamola|unisex|The crown is mixed with wealth.
 Adedapo|boy|Crowns have come together.
 Adedayo|unisex|The crown has become joy.
@@ -20,11 +34,14 @@ Adedotun|boy|The crown has been renewed.
 Adedoyin|unisex|The crown has become sweet.
 Adefemi|boy|The crown loves me.
 Adefisayo|unisex|The crown has added to joy.
-Adefolarin|boy|The crown walks with wealth.
 Adefolahan|boy|The crown displays wealth.
 Adefolake|girl|The crown cares for wealth.
+Adefolarin|boy|The crown walks with wealth.
 Adefowope|unisex|The crown has brought thanks.
 Adegbenro|boy|The crown has taken its place.
+Adegbesan|boy|The crown has avenged a wrong.
+Adegbola|unisex|The crown has lifted up honour.
+Adegbolahan|unisex|The crown has revealed its prosperity.
 Adegoke|boy|The crown has risen.
 Adeife|unisex|Crown of love.
 Adejare|boy|The crown is vindicated.
@@ -33,12 +50,18 @@ Adejola|unisex|The crown enjoys wealth.
 Adejompo|boy|Crowns have gathered together.
 Adejumo|boy|The crown has brought people together.
 Adejuwon|boy|The crown is greater than them.
+Adekanbi|boy|It is my turn to bring forth royalty.
+Adekeye|boy|The crown deserves to be cherished.
 Adekunle|boy|The crown has filled the home.
 Adelaja|boy|The crown has settled a dispute.
 Adelani|boy|We possess the crown.
+Adeleke|unisex|The crown has prevailed.
 Adelere|boy|The crown has its reward.
+Adeleye|boy|Royalty has come with distinction.
 Adelodun|unisex|The crown has become a celebration.
+Adelowo|boy|The crown has wealth.
 Ademide|unisex|My crown has arrived.
+Ademiluyi|boy|The crown has bestowed this honour on me.
 Ademola|boy|The crown is joined with wealth.
 Adenike|girl|The crown is to be cherished.
 Adeniran|boy|The crown has a place in the family.
@@ -52,6 +75,7 @@ Adeoluwa|unisex|The crown of God.
 Adeoti|unisex|The crown does not fade.
 Adeoye|boy|Crown of distinction.
 Adepeju|girl|The crown is complete.
+Adeponle|unisex|The crown has honoured me.
 Aderemi|unisex|The crown comforts me.
 Aderinsola|girl|The crown walks into wealth.
 Aderoju|unisex|The crown brings comfort.
@@ -67,112 +91,182 @@ Adetokunbo|unisex|The crown has returned from overseas.
 Adetola|unisex|The crown is worthy of wealth.
 Adetomi|unisex|The crown is enough for me.
 Adetomilola|girl|The crown is enough wealth for me.
+Adetoro|unisex|The crown is peaceful.
 Adetoun|girl|The crown is worthy of praise.
 Adetoyese|unisex|The crown deserves celebration.
 Adetunji|boy|The crown has awakened again.
+Adetunmibi|unisex|Royalty has borne me again.
 Adetutu|girl|The crown is gentle and peaceful.
 Adewale|boy|The crown has come home.
 Adewemimo|unisex|The crown has washed me clean.
+Adewole|boy|The crown has entered the house.
 Adewumi|unisex|I desire the crown.
 Adeyemi|boy|The crown befits me.
+Adeyemo|boy|The crown befits the child.
 Adeyeye|boy|The crown is fitting.
 Adeyinka|unisex|The crown surrounds me.
 Adeyipo|boy|The crown holds its place.
 Adeyoola|unisex|The crown rejoices in wealth.
 Adeyoye|boy|The crown rejoices in honour.
+Adigun|boy|One who sets things straight.
+Adisa|boy|One whose words are clear.
 Adunni|girl|One who is sweet to have.
+Adunola|girl|The sweetness of honour.
 Afolabi|boy|Born into wealth.
 Afolahan|boy|One who displays wealth.
 Afolasade|girl|Wealth is used to make a crown.
+Agboola|boy|A pool or gathering of prosperity.
+Ajayi|boy|A traditional birth name associated with a child born face down.
 Ajibade|boy|One who wakes to meet the crown.
+Ajibike|girl|One who wakes to find someone to cherish.
 Ajibola|unisex|One who wakes to meet wealth.
 Ajiboye|boy|One who wakes to meet honour.
 Ajiferuke|unisex|One who wakes to receive care.
 Ajoke|girl|One cherished by all.
+Akin|boy|Valour or a brave person.
 Akinade|boy|The brave one wears a crown.
+Akinbiyi|boy|Valour has brought forth this child.
 Akinbode|boy|The brave one has arrived.
 Akindele|boy|The brave one has come home.
 Akinfemi|boy|The brave one loves me.
 Akinjide|boy|The brave one has awakened.
-Akinloye|boy|The brave one has honour.
+Akinkunmi|boy|Valour has filled my life.
+Akinlabi|boy|We have brought forth a courageous child.
+Akinlade|boy|Valour has brought the crown.
+Akinlana|boy|Courage has opened the way.
 Akinlolu|boy|Bravery belongs to the Lord.
+Akinloye|boy|The brave one has honour.
 Akinola|boy|The brave one has wealth.
 Akintayo|boy|Bravery is worthy of joy.
+Akintobi|boy|Valour is great.
 Akintola|boy|Bravery is worthy of wealth.
 Akintomiwa|boy|The brave one has come to me.
 Akintunde|boy|The brave one has returned.
 Akinwale|boy|The brave one has come home.
 Akinwande|boy|The brave one has come looking for me.
+Akinwumi|boy|I desire courage.
 Akinyemi|boy|Bravery befits me.
 Akinyinka|boy|Bravery surrounds me.
+Alaba|unisex|A traditional name for the child born after Idowu.
+Alabi|boy|A traditional Yoruba male praise-name; the interpretation depends on the family.
+Alade|unisex|One who possesses a crown.
+Alake|girl|Someone who is cherished.
+Anjolaoluwa|unisex|We are enjoying the Lord's favour.
 Anu|unisex|Mercy; often part of a longer name.
-Anuoluwapo|unisex|God's mercy is abundant.
-Anuoluwatomi|unisex|God's mercy is enough for me.
 Anuoluwa|unisex|The mercy of God.
 Anuoluwagbemiga|unisex|God's mercy has lifted me up.
 Anuoluwakiitan|unisex|God's mercy never ends.
 Anuoluwalere|unisex|God's mercy has its reward.
 Anuoluwamipo|unisex|God's mercy is abundant around me.
 Anuoluwani|unisex|We have God's mercy.
+Anuoluwapo|unisex|God's mercy is abundant.
 Anuoluwaseun|unisex|God's mercy has done this.
+Anuoluwatomi|unisex|God's mercy is enough for me.
 Aramide|girl|My beloved has arrived.
+Ariyike|girl|One who deserves to be loved and cherished.
+Atinuke|girl|A child cherished from within the womb.
+Awero|girl|A traditional Yoruba female praise-name with family-specific meanings.
+Ayanfe|unisex|A chosen and beloved person.
 Ayinke|girl|One praised and cherished.
 Ayo|unisex|Joy; often part of a longer name.
 Ayobami|unisex|Joy has met me.
+Ayobola|unisex|Joy has met honour.
+Ayobunmi|unisex|Joy has been given to me.
+Ayodamola|unisex|Joy has mingled me with honour.
 Ayodeji|boy|Joy has become twofold.
 Ayodele|unisex|Joy has come home.
 Ayodimeji|boy|My joy has doubled.
 Ayofemi|unisex|Joy loves me.
 Ayokunle|unisex|Joy has filled the home.
 Ayomide|unisex|My joy has arrived.
+Ayomikulehin|unisex|May my joy never leave me behind.
 Ayomikun|unisex|My joy is full.
 Ayomiposi|unisex|My joy has increased.
 Ayoola|unisex|The joy of wealth and honour.
+Ayooluwa|unisex|The joy of the Lord.
 Ayorinde|unisex|Joy has walked in.
 Ayotomi|unisex|Joy is enough for me.
 Ayotomiwa|unisex|Joy has come to me.
 Ayotunde|unisex|Joy has returned.
 Ayowale|unisex|Joy has come home.
 Ayoyemi|unisex|Joy befits me.
+Babafemi|boy|Father loves me.
+Babajide|boy|Father has returned.
+Babalola|boy|Father is associated with honour.
+Babanifemi|boy|Father has love for me.
 Babatunde|boy|Father has returned.
 Babatunji|boy|Father has awakened again.
+Babawale|boy|Father has come home.
 Bamidele|unisex|Come home with me.
 Bamigboye|boy|Join me in receiving honour.
+Bankole|boy|Build a house together with me.
+Bayo|unisex|Short form of Adebayo or other names expressing joy.
+Bimpe|girl|Short form of Abimpe or Adebimpe.
+Bisi|unisex|Short form of Adebisi or Olabisi, with the idea of increase.
+Bola|unisex|Short form of names such as Adebola and Abimbola.
 Bolade|unisex|One who arrives with a crown.
+Bolaji|unisex|One who awakens with honour.
 Bolanle|girl|One who finds wealth at home.
 Bolarinwa|unisex|One who arrives with wealth.
+Bolatito|unisex|Honour is enough.
 Bolu|unisex|A short form found in several longer names.
 Boluwatife|unisex|As God wishes.
-Bukunmi|unisex|Bless me.
 Bukola|unisex|Added wealth and honour.
+Bukunmi|unisex|Bless me.
 Bunmi|unisex|Give to me; a short form of a longer name.
+Dada|unisex|A birth name associated with naturally matted or locked hair.
 Damilare|unisex|Vindicate me.
 Damilola|unisex|Bless me with wealth.
 Damisi|unisex|Spare me; preserve my life.
 Dara|unisex|Good; a short form of a longer name.
+Daramola|unisex|The good has mingled with honour.
 Darasimi|unisex|Be good to me.
+Dayo|unisex|Become joy; a short form of names such as Temidayo.
+Debola|unisex|Short form of Adebola.
+Demilade|unisex|Crown me.
 Dideoluwa|unisex|The rising of the Lord.
 Doyinsola|girl|Sweetness has come into wealth.
 Dupe|girl|Give thanks; short for a longer name.
+Durodola|unisex|Stay until prosperity arrives.
+Durojaiye|unisex|Stay to enjoy life.
+Durosinmi|unisex|Stay to care for me in old age.
+Durotimi|unisex|Stay by my side.
 Ebun|unisex|A gift.
 Ebunoluwa|unisex|A gift from God.
+Ekundayo|unisex|Sorrow and tears have turned into happiness.
 Eniola|unisex|A person of wealth and honour.
-Enitan|unisex|A person with a story.
+Eniolorunda|unisex|A person created by God.
 Enioluwafe|unisex|A person whom God loves.
 Enioluwani|unisex|A person who belongs to God.
-Eniolorunda|unisex|A person created by God.
+Enitan|unisex|A person with a story.
 Eri|unisex|Testimony; often part of a longer name.
 Eriifeoluwa|unisex|A testimony of God's love.
 Erioluwa|unisex|God's testimony.
 Eritomiwa|unisex|Testimony has come to me.
+Esubiyi|unisex|Esu has brought forth this one.
+Esugbayi|unisex|Esu has rescued this child.
 Ewatomi|girl|Beauty is enough for me.
 Ewatomilola|girl|Beauty is enough wealth for me.
 Ewawunmi|girl|I desire beauty.
 Eyitayo|unisex|This is worthy of joy.
+Fabiyi|unisex|Ifa has brought forth this child.
+Fadare|unisex|Ifa has vindicated me.
 Fadekemi|girl|Care for me with the crown.
 Fadesewa|girl|Adorned with the crown's beauty.
+Fagbemi|unisex|Ifa has supported or lifted me.
+Fagunwa|boy|Ifa has come looking for us; a traditional name with interpretations dependent on tone.
+Falade|unisex|Ifa has brought royalty.
+Falana|boy|Ifa has opened the way.
+Falola|unisex|Ifa has bestowed honour.
 Faramade|unisex|Move closer to the crown.
 Faramola|unisex|Move closer to wealth.
+Fasola|unisex|Ifa has bestowed prosperity or honour.
+Fawole|boy|Ifa has entered the house.
+Fayemi|unisex|Ifa suits me.
+Fayinka|unisex|Ifa surrounds me.
+Femi|unisex|Love me; a shortened form of compound names.
+Feranmi|unisex|Love me, or one who loves me.
+Feyifoluwa|unisex|Give this one to the Lord.
 Feyikemi|girl|Use this to care for me.
 Feyisara|girl|Use this as a wonder.
 Feyisayo|unisex|Use this to add to joy.
@@ -184,36 +278,47 @@ Folabi|boy|Born into wealth; a short form of Afolabi.
 Folake|girl|One cared for with wealth.
 Folarin|boy|One who walks with wealth.
 Folasade|girl|Wealth is used to make a crown.
-Folashayo|unisex|Wealth has added to joy.
 Folashade|girl|A spelling of Folasade: wealth is used to make a crown.
+Folashayo|unisex|Wealth has added to joy.
 Folorunsho|unisex|One entrusted to God's care.
 Folusho|unisex|One placed in the Lord's care.
 Funke|girl|One given to be cherished.
 Funmilayo|girl|Give me joy.
-Gbemisola|girl|Carry me into wealth.
-Gbemisoke|unisex|Lift me up.
-Gbemileke|unisex|Lift me above my troubles.
+Gbadebo|boy|The crown has returned.
 Gbemiga|unisex|Lift me high.
-Ibidunni|girl|Birth is sweet.
+Gbemileke|unisex|Lift me above my troubles.
+Gbeminiyi|unisex|Raise me into a position of honour.
+Gbemisoke|unisex|Lift me up.
+Gbemisola|girl|Carry me into wealth.
+Gbenga|boy|Lift me up; short form of Olugbenga and related names.
+Gbolahan|boy|Bring prosperity into the open.
 Ibidun|girl|Birth is sweet.
+Ibidunni|girl|Birth is sweet.
+Ibironke|girl|Birth has brought someone to cherish.
 Ibukun|unisex|Blessing.
 Ibukunoluwa|unisex|The blessing of God.
 Ibukunoluwapo|unisex|God's blessing is abundant.
 Idowu|unisex|A child born after twins.
+Ifafunmike|unisex|Ifa has graced me with a child to cherish.
+Ifafunmilayo|unisex|Ifa has blessed me with happiness.
+Ifagbenga|unisex|Ifa has lifted me up.
+Ifakemi|unisex|Ifa cherishes me.
+Ifakorede|unisex|Ifa has brought goodness.
+Ifatomisin|unisex|Ifa is sufficient for my worship.
 Ife|unisex|Love; often part of a longer name.
 Ifeade|unisex|The love of the crown.
 Ifeayo|unisex|The love of joy.
-Ifeoluwa|unisex|The love of God.
-Ifeoluwapo|unisex|God's love is abundant.
-Ifeoluwakitan|unisex|God's love never ends.
-Ifeoluwatomi|unisex|God's love is enough for me.
 Ifedayo|unisex|Love has become joy.
 Ifedolapo|unisex|Love has joined with wealth.
 Ifedunni|girl|Love is sweet to have.
 Ifeduro|unisex|Love endures.
 Ifekunle|unisex|Love has filled the home.
-Ifemide|unisex|My love has arrived.
 Ifemi|unisex|My love.
+Ifemide|unisex|My love has arrived.
+Ifeoluwa|unisex|The love of God.
+Ifeoluwakitan|unisex|God's love never ends.
+Ifeoluwapo|unisex|God's love is abundant.
+Ifeoluwatomi|unisex|God's love is enough for me.
 Ifetayo|unisex|Love is worthy of joy.
 Ifetola|unisex|Love is worthy of wealth.
 Ifetomi|unisex|Love is enough for me.
@@ -223,8 +328,9 @@ Ifeyemi|unisex|Love befits me.
 Ileri|unisex|Promise; often part of a longer name.
 Ilerioluwa|unisex|The promise of God.
 Ilerioluwakiye|unisex|God's promise does not fail.
-Iremide|unisex|My goodness has arrived.
+Inioluwa|unisex|The Lord's possession.
 Ire|unisex|Goodness; good fortune.
+Iremide|unisex|My goodness has arrived.
 Ireoluwa|unisex|The goodness of God.
 Ireoluwatomi|unisex|God's goodness is enough for me.
 Ireti|girl|Hope.
@@ -237,6 +343,7 @@ Ishola|boy|One born into wealth.
 Itunu|unisex|Comfort.
 Itunuoluwa|unisex|The comfort of God.
 Iwalewa|girl|Good character is beauty.
+Iyabo|girl|Mother has returned.
 Iyanu|unisex|Wonder; a miracle.
 Iyanuoluwa|unisex|The wonder of God.
 Iyanuoluwapo|unisex|God's wonders are abundant.
@@ -253,20 +360,32 @@ Jokotade|girl|Sit with the crown.
 Jomiloju|unisex|You amaze me.
 Juwon|unisex|A short form of names meaning greater or surpassing.
 Kehinde|unisex|The second-born twin.
+Kikelola|girl|Someone to cherish with honour.
 Kikelomo|girl|A child to be cherished.
+Kikiope|unisex|Nothing but thanksgiving.
 Kofoworola|girl|Wealth was not bought with money.
 Kokumo|unisex|This child will not die again; a traditional protective name.
 Kolade|boy|Bring the crown.
 Kolapo|boy|Gather wealth together.
+Kolawole|boy|Bring honour into the house.
 Korede|unisex|Good fortune has arrived.
 Koyinsola|girl|Bring sweetness into wealth.
+Kumolu|boy|Death has taken a prominent person.
 Kunle|boy|Filled the home; a short form of a longer name.
+Kuti|unisex|A traditional name associated with survival in the face of death.
+Ladipo|boy|Short form of Oladipupo.
 Lanre|unisex|Wealth is progressing; often short for Olanrewaju.
+Laolu|unisex|Short form of Olaoluwa.
 Lara|girl|A short form found in several longer Yorùbá names.
 Layo|unisex|In joy; a short form of a longer name.
 Leke|boy|Above; a short form of a longer name.
 Lola|girl|Wealth or honour; a short form of a longer name.
+Lolade|unisex|Honour is here; short form of related compound names.
+Mabayoje|unisex|May my happiness not be spoiled.
+Mabinuori|unisex|Do not be angry with your destiny.
 Mayowa|unisex|Bring joy.
+Mobolaji|unisex|I woke to meet prosperity.
+Modupe|unisex|I am thankful.
 Mofe|unisex|I desire; a short form of a longer name.
 Mofeoluwa|unisex|I desire God.
 Mofeyisade|girl|I use this to make a crown.
@@ -277,9 +396,11 @@ Mojisola|girl|I have awakened to wealth.
 Mojola|unisex|I enjoy wealth.
 Mojolajesu|unisex|I enjoy the wealth of Jesus.
 Mojolaoluwa|unisex|I enjoy God's wealth.
-Morenike|girl|I have found someone to cherish.
 Morayo|girl|I have found joy.
+Morenike|girl|I have found someone to cherish.
+Morenikeji|girl|I have found a companion.
 Morire|unisex|I have found goodness.
+Morounke|girl|I have someone to cherish.
 Mosunmola|girl|I have moved closer to wealth.
 Motunrayo|girl|I have found joy again.
 Motunrola|girl|I have found wealth again.
@@ -287,30 +408,58 @@ Moyosore|unisex|I rejoice in favour.
 Nifemi|unisex|Love me; a short form of a longer name.
 Niniola|girl|Having wealth and honour.
 Niyi|boy|Honour; a short form of a longer name.
+Obadare|boy|The king has vindicated me.
+Obadele|boy|The king has arrived home.
 Obafemi|boy|The king loves me.
+Obafunmi|unisex|The king has given me a gift.
 Obafunmilayo|unisex|The king has given me joy.
+Obagbemiga|unisex|The king has raised me up.
 Obaloluwa|unisex|God is king.
 Obanifemi|unisex|The king loves me.
 Obaniyi|boy|The king has honour.
 Obasegun|boy|The king has won the victory.
+Obatola|unisex|The king is worthy of honour.
 Obatomi|unisex|The king is enough for me.
-Olamide|unisex|My wealth has arrived.
-Olamilekan|boy|My wealth has increased.
-Olamiposi|unisex|My wealth has increased.
+Odewale|boy|The hunter has come home.
+Ogunbiyi|unisex|Ogun brought forth this child.
+Ogundare|unisex|Ogun has vindicated me.
+Ogundele|boy|Ogun has come back home.
+Ogundiran|boy|Ogun has become part of the lineage.
+Ogunfemi|unisex|Ogun loves me.
+Ogunlaja|boy|Ogun has settled the dispute.
+Ogunleke|boy|Ogun has overcome.
+Ogunniran|boy|Ogun is present in the lineage.
+Ogunsola|unisex|Ogun has bestowed honour.
+Oguntoyin|unisex|Ogun deserves praise.
+Ogunwale|boy|Ogun has come home.
+Ogunyemi|unisex|Ogun is fitting for me.
+Ojediran|unisex|The ancestral tradition has become part of the lineage.
+Olabamiji|unisex|Honour has doubled for me.
+Olabisi|unisex|Honour or prosperity has increased.
 Oladapo|boy|Wealth has come together.
 Oladayo|unisex|Wealth has become joy.
+Oladele|unisex|Prosperity has arrived at home.
 Oladimeji|boy|My wealth has doubled.
 Oladipupo|boy|Wealth has become abundant.
+Oladiran|boy|Honour has become hereditary.
+Oladolapo|unisex|Prosperity is gathered together.
 Oladotun|boy|Wealth has been renewed.
 Olafemi|boy|Wealth loves me.
+Olagoke|boy|Prosperity has risen.
+Olaitan|unisex|Prosperity is inexhaustible.
 Olajide|boy|Wealth has awakened.
 Olajumoke|girl|Wealth is cherished together.
+Olajuwon|unisex|Prosperity surpasses them.
 Olakunle|boy|Wealth has filled the home.
 Olalekan|boy|Wealth has increased.
 Olalere|boy|Wealth has its reward.
 Olaleye|boy|Wealth has honour.
+Olamide|unisex|My wealth has arrived.
+Olamilekan|boy|My wealth has increased.
+Olamiposi|unisex|My wealth has increased.
 Olanike|girl|Wealth is to be cherished.
 Olanipekun|boy|Wealth has no limit.
+Olaniyan|boy|One possessing honour and distinction.
 Olaniyi|boy|Wealth has honour.
 Olanrewaju|unisex|Wealth is moving forward.
 Olaoluwa|unisex|The wealth of God.
@@ -321,6 +470,7 @@ Olasupo|boy|Wealth has gathered together.
 Olatayo|unisex|Wealth is worthy of joy.
 Olatomi|unisex|Wealth is enough for me.
 Olatomiwa|unisex|Wealth has come to me.
+Olatunbosun|unisex|Honour has come closer again.
 Olatunde|boy|Wealth has returned.
 Olawale|boy|Wealth has come home.
 Olawunmi|girl|I desire wealth.
@@ -328,19 +478,27 @@ Olayemi|unisex|Wealth befits me.
 Olayinka|unisex|Wealth surrounds me.
 Olayiwola|boy|Wealth surrounds honour.
 Olubamise|unisex|God helps me.
+Olubukola|unisex|The Lord has added to prosperity.
 Olubunmi|girl|God has given me a gift.
 Oludamilola|unisex|God has blessed me with wealth.
 Oludamola|unisex|God has joined me with wealth.
+Olufela|boy|The Lord desires honour.
 Olufemi|boy|God loves me.
+Olufisayo|unisex|The Lord has added joy.
 Olufunke|girl|God has given me someone to cherish.
+Olufunmike|unisex|The Lord has given me someone to cherish.
 Olufunmilayo|girl|God has given me joy.
-Olugbenga|boy|God has lifted me up.
 Olugbemiga|boy|God has lifted me high.
+Olugbenga|boy|God has lifted me up.
+Olujimi|boy|The Lord has awakened me.
+Olukayode|unisex|The Lord has brought joy.
+Olukemi|girl|The Lord cherishes me.
+Olukorede|unisex|The Lord has brought goodness.
 Olumayowa|unisex|God brings joy.
 Olumide|boy|My Lord has arrived.
 Olumuyiwa|boy|God has brought this child.
-Oluremi|unisex|God comforts me.
 Oluranti|unisex|God remembers.
+Oluremi|unisex|God comforts me.
 Olusayo|unisex|God has added to joy.
 Olusegun|boy|God has won the victory.
 Olusola|unisex|God has made wealth.
@@ -348,21 +506,27 @@ Olusomiji|unisex|God has revived me.
 Olutayo|unisex|God is worthy of joy.
 Olutobi|unisex|God is great.
 Olutomi|unisex|God is enough for me.
+Olutosin|unisex|The Lord is worthy of worship.
 Olutoyin|unisex|God is worthy of praise.
 Olutunde|boy|God has returned.
+Oluwabunmi|unisex|The Lord has given me a gift.
 Oluwadamilare|unisex|God has vindicated me.
 Oluwadamilola|unisex|God has blessed me with wealth.
 Oluwadara|unisex|God is good.
+Oluwadarasimi|unisex|The Lord has been good to me.
 Oluwadayisi|unisex|God has spared this child.
 Oluwadolapo|unisex|God has joined wealth together.
 Oluwafemi|unisex|God loves me.
+Oluwaferanmi|unisex|The Lord loves me.
 Oluwafeyikemi|girl|God has given me this child to cherish.
 Oluwafikayomi|unisex|God has added to my joy.
 Oluwafikunayomi|unisex|God has added to my joy.
+Oluwafunmike|unisex|The Lord has given me someone to cherish.
 Oluwafunmilayo|girl|God has given me joy.
 Oluwagbemiga|unisex|God has lifted me high.
 Oluwagbemileke|unisex|God has lifted me above my troubles.
 Oluwagbenga|boy|God has lifted me up.
+Oluwagbotemi|unisex|The Lord has heard me.
 Oluwakayode|unisex|God has brought joy.
 Oluwakemi|girl|God cares for me.
 Oluwakorede|unisex|God has brought good fortune.
@@ -377,110 +541,152 @@ Oluwalowo|unisex|God has wealth.
 Oluwamayowa|unisex|God brings joy.
 Oluwamide|unisex|My God has arrived.
 Oluwamisayo|unisex|God has added to my joy.
+Oluwamuyiwa|unisex|The Lord has brought this honour.
 Oluwanifemi|unisex|God loves me.
 Oluwanimisi|unisex|God inspires me.
 Oluwapamilerin|unisex|God has made me smile.
 Oluwapelumi|unisex|God is with me.
 Oluwarantimi|unisex|God remembers me.
 Oluwarantola|unisex|God remembers wealth and honour.
-Oluwaremilekun|unisex|God has dried my tears.
 Oluwaremileke|unisex|God has comforted me with victory.
+Oluwaremilekun|unisex|God has dried my tears.
 Oluwarotimi|unisex|God stands by me.
 Oluwasegun|unisex|God has won the victory.
-Oluwaseun|unisex|God has done this.
-Oluwaseyi|unisex|God has done this.
 Oluwasemilore|unisex|God has shown me favour.
+Oluwasetemi|unisex|The Lord has acted on my behalf.
+Oluwaseun|unisex|God has done this.
+Oluwaseyanu|unisex|The Lord has worked a wonder.
+Oluwaseyi|unisex|God has done this.
+Oluwaseyifunmi|unisex|God has done this for me.
 Oluwasikemi|girl|God has added to my care.
 Oluwasindara|unisex|God is still doing wonderful things.
 Oluwasola|unisex|God has made wealth.
 Oluwasore|unisex|God has shown kindness.
 Oluwatan|unisex|God is sufficient.
-Oluwatishe|unisex|God has done it.
 Oluwatimilehin|unisex|God supports me.
+Oluwatimileyin|unisex|The Lord has supported me.
 Oluwatise|unisex|God has done this.
+Oluwatishe|unisex|God has done it.
 Oluwatobiloba|unisex|God is a great king.
 Oluwatofunmi|unisex|God is enough for me.
 Oluwatomi|unisex|God is enough for me.
-Oluwatomiwa|unisex|God has come to me.
 Oluwatomisin|unisex|God is worthy of my worship.
+Oluwatomiwa|unisex|God has come to me.
 Oluwatoni|unisex|God is enough to have.
+Oluwatosin|unisex|The Lord deserves worship.
 Oluwatoyosi|unisex|God has added to joy.
 Oluwatumininu|unisex|God comforts me.
 Oluwatunmise|unisex|God has renewed me.
+Oluwawemimo|unisex|The Lord has made me clean or holy.
 Oluwayemisi|unisex|God has honoured me.
 Oluwayemisiola|unisex|God has honoured me with wealth.
 Oluwayimika|unisex|God surrounds me with honour.
 Oluwayinka|unisex|God surrounds me.
-Oluwaseyifunmi|unisex|God has done this for me.
-Omobolanle|girl|A child who finds wealth at home.
+Oluwole|boy|The Lord has entered the house.
+Oluyemi|unisex|The Lord suits me.
 Omobolaji|unisex|A child awakens with wealth.
+Omobolanle|girl|A child who finds wealth at home.
 Omobowale|unisex|A child has returned home.
+Omoboye|unisex|A child has brought a title.
+Omobukunmi|unisex|A child has brought me blessing.
 Omodara|unisex|A child is good.
+Omodayo|unisex|A child has become joy.
 Omodolapo|unisex|A child has joined with wealth.
 Omofolahan|unisex|A child displays wealth.
+Omokunle|unisex|Children fill the home.
 Omolade|unisex|A child is a crown.
 Omolara|girl|A child is family.
 Omolayo|unisex|A child is joy.
 Omolewa|girl|A child is beautiful.
-Omololu|unisex|A child belongs to God.
 Omolola|girl|A child is wealth.
+Omololaoluwa|unisex|A child is the glory of the Lord.
+Omololu|unisex|A child belongs to God.
 Omoluwa|unisex|A child of God.
 Omonike|girl|A child is to be cherished.
 Omoniyi|unisex|A child is honour.
+Omoponle|unisex|A child has honoured me.
+Omorere|unisex|A good child.
 Omorinsola|girl|A child walks into wealth.
 Omotara|girl|A child is part of the family.
 Omotayo|unisex|A child is worthy of joy.
 Omotola|unisex|A child is worthy of wealth.
 Omotolani|unisex|A child is worthy of having wealth.
 Omotomi|unisex|A child is enough for me.
+Omotunde|unisex|A child has returned.
 Omowale|unisex|A child has come home.
 Omowunmi|girl|I desire a child.
 Omoyemi|unisex|A child befits me.
 Omoyeni|girl|A child is worthy to have.
 Omoyimika|unisex|A child surrounds me with honour.
 Omoyosola|girl|A child rejoices in wealth.
-Opeyemi|unisex|Gratitude befits me.
+Ope|unisex|Thanksgiving; also a short form of longer names.
+Opefoluwa|unisex|Thanks be to the Lord.
 Opeoluwa|unisex|Thanks to God.
 Opeoluwatomi|unisex|Gratitude to God is enough for me.
+Opeyemi|unisex|Gratitude befits me.
 Oreofe|unisex|Grace; unearned favour.
 Oreofeoluwa|unisex|The grace of God.
 Oreoluwa|unisex|A gift from God.
 Oreoluwatomi|unisex|God's gift is enough for me.
 Oresanya|boy|A favour has rewarded suffering.
 Oriyomi|unisex|My destiny has saved me.
+Osanyinde|unisex|Osanyin has arrived.
+Osunbiyi|unisex|Osun has given birth to this one.
+Osunbunmi|unisex|Osun has given me a gift.
+Osunfemi|unisex|Osun loves me.
+Osunmade|unisex|Osun has crowned me.
+Osuntoke|unisex|Osun is sufficient to cherish.
+Osuntoki|unisex|Osun deserves salutation and praise.
+Oyabunmi|unisex|Oya has given me a gift.
+Oyatomi|unisex|Oya is sufficient for me.
+Oyedeji|boy|Titles or honours have doubled.
 Oyekanmi|boy|Honour has reached me.
+Oyekunle|boy|Titles and honours fill the home.
+Oyelola|unisex|A title brings honour.
+Oyeyemi|unisex|A title is fitting for me.
+Oyinade|girl|The sweetness of royalty.
+Oyinadun|girl|Honey is sweet.
 Oyindamola|girl|Sweetness is mixed with wealth.
-Oyinlola|girl|Wealth is sweet like honey.
+Oyindun|unisex|Honey is sweet.
+Oyinfunmi|unisex|Sweetness has been given to me.
 Oyinkansola|girl|Sweetness has been added to wealth.
 Oyinkanyinsola|girl|Sweetness has been added to wealth.
 Oyinlade|girl|The crown is sweet like honey.
-Oyinloye|girl|Honour is sweet like honey.
+Oyinlola|girl|Wealth is sweet like honey.
 Oyinloluwa|girl|God's sweetness.
+Oyinloye|girl|Honour is sweet like honey.
 Oyinmide|girl|My sweetness has arrived.
+Oyintola|girl|Sweetness is worthy of wealth.
 Oyintomi|girl|Sweetness is enough for me.
 Oyintomilola|girl|Sweetness is enough wealth for me.
-Oyintola|girl|Sweetness is worthy of wealth.
 Oyinwande|girl|Sweetness has come looking for me.
 Pamilerin|unisex|Make me smile.
 Pelumi|unisex|With me; a short form of Oluwapelumi.
-Remilekun|unisex|Dry my tears.
 Remileke|unisex|Comfort me with victory.
+Remilekun|unisex|Dry my tears.
 Rereloluwa|unisex|God is good.
 Rinsola|girl|Walk into wealth; a short form of a longer name.
 Ronke|girl|Someone to cherish; a short form of a longer name.
 Rotimi|unisex|Stand by me.
 Sade|girl|A short form of Folasade and other crown names.
+Sangobunmi|unisex|Sango has given me a gift.
+Sangodele|boy|Sango has arrived home.
+Sangowale|boy|Sango has come home.
+Sangowunmi|unisex|I desire Sango.
 Segun|boy|Victory; a short form of a longer name.
 Seun|unisex|Give thanks; a short form of a longer name.
 Seyi|unisex|Has done this; a short form of a longer name.
+Sijuade|unisex|Look towards the crown.
+Sijuwade|unisex|Look towards the crown.
+Sikemi|girl|Add to my care.
+Simi|unisex|Rest or short form of related compound names.
 Similoluwa|unisex|Rest in God.
 Simisola|girl|Rest in wealth and comfort.
-Sijuwade|unisex|Look towards the crown.
-Sijuade|unisex|Look towards the crown.
-Sikemi|girl|Add to my care.
 Sinmiloluwa|unisex|Rest in God.
 Sola|unisex|A short form of several names associated with wealth.
 Taiwo|unisex|The first-born twin; the one who tastes the world first.
+Tanimola|unisex|Who knows tomorrow.
+Temi|unisex|My own; a short form of a longer name.
 Temidayo|unisex|My own has become joy.
 Temidire|unisex|My own has become goodness.
 Temilade|unisex|The crown belongs to me.
@@ -490,34 +696,37 @@ Temiloluwa|unisex|I belong to God.
 Temini|unisex|My own.
 Temitayo|unisex|My own is worthy of joy.
 Temitola|unisex|My own is worthy of wealth.
-Temitope|unisex|My own is worthy of thanks.
 Temitomilola|unisex|My own is enough wealth for me.
 Temitomisin|unisex|My own is worthy of worship.
+Temitope|unisex|My own is worthy of thanks.
 Temitopeloluwa|unisex|My own is worthy of thanks to God.
-Temi|unisex|My own; a short form of a longer name.
-Teniola|girl|One who possesses wealth.
 Tenilayo|unisex|Joy belongs to us.
 Tenilola|unisex|Wealth belongs to us.
+Teniola|girl|One who possesses wealth.
 Tife|unisex|A short form of Boluwatife: as God wishes.
 Tijesunimi|unisex|I belong to Jesus.
 Timilehin|unisex|Support me; stand behind me.
-Tiwalade|unisex|The crown belongs to us.
 Tiwa|unisex|Our own; a short form of a longer name.
+Tiwalade|unisex|The crown belongs to us.
 Tiwaloluwa|unisex|We belong to God.
+Tiwani|unisex|This one belongs to us.
 Tiwatope|unisex|Our own is worthy of thanks.
-Tobiloba|unisex|A great king; a short form of Oluwatobiloba.
 Tobi|unisex|Great; a short form of a longer name.
+Tobiloba|unisex|A great king; a short form of Oluwatobiloba.
 Tofunmi|unisex|Enough for me; a short form of a longer name.
 Tokunbo|unisex|One who has returned from overseas.
 Tolani|unisex|Worthy of having; a short form of a longer name.
 Tolu|unisex|Belongs to God; a short form of a longer name.
-Tolulope|unisex|Thanks belong to God.
 Tolulola|unisex|Wealth belongs to God.
-Toluwalope|unisex|Thanks belong to God.
-Toluwanimi|unisex|I belong to God.
-Toluwani|unisex|Belongs to God.
+Tolulope|unisex|Thanks belong to God.
 Toluwalase|unisex|Authority belongs to God.
 Toluwalashe|unisex|A spelling of Toluwalase: authority belongs to God.
+Toluwalogo|unisex|Glory belongs to the Lord.
+Toluwalola|unisex|Honour belongs to the Lord.
+Toluwalope|unisex|Thanks belong to God.
+Toluwani|unisex|Belongs to God.
+Toluwanimi|unisex|I belong to God.
+Toluwatobi|unisex|What belongs to the Lord is great.
 Tomi|unisex|Enough for me; a short form of a longer name.
 Tomilola|unisex|Enough wealth for me; a short form of a longer name.
 Tomisin|unisex|Worthy of worship; a short form of a longer name.
@@ -527,18 +736,19 @@ Tosinoluwa|unisex|God is worthy of worship.
 Toyin|unisex|Worthy of praise; a short form of a longer name.
 Toyosi|unisex|Added to joy; a short form of a longer name.
 Tumininu|unisex|Comfort me.
-Tunmise|unisex|Renew me.
 Tunde|boy|Has returned; a short form of a longer name.
+Tunmise|unisex|Renew me.
 Wale|boy|Has come home; a short form of a longer name.
 Wura|girl|Gold; a short form of a longer name.
-Wuraola|girl|Gold of wealth and honour.
 Wurami|girl|My gold.
+Wuraola|girl|Gold of wealth and honour.
 Yejide|girl|Mother has awakened.
 Yemisi|girl|Honour me; a short form of a longer name.
 Yetunde|girl|Mother has returned.
 Yewande|girl|Mother has returned.
 Yimika|unisex|Surround me with honour.
 Yinka|unisex|Surrounds me; a short form of a longer name.
+
 [Oriki]
 Abeke|girl|One whose care is sought; a cherished child.
 Aduke|girl|One people compete to cherish.
@@ -551,345 +761,911 @@ Amoke|girl|One known and cherished.
 Anike|girl|One born to be cherished.
 Arike|girl|One cherished on sight.
 Asabi|girl|One specially chosen to be born.
-Ashabi|girl|A spelling of Asabi: one specially chosen to be born.
 Asake|girl|One specially chosen to be cherished.
+Ashabi|girl|A spelling of Asabi: one specially chosen to be born.
 Ayinde|boy|One whose arrival is praised.
 Ayoka|girl|One who brings joy to those around her.
 Ishola|boy|One born into wealth.
+
 [English]
+Aaron|boy|An ancient name with uncertain origin, often interpreted as exalted.
+Abby|girl|A short form of Abigail.
+Abel|boy|Breath or vapour, from Hebrew.
 Abigail|girl|My father's joy.
+Abilene|girl|A biblical place-name associated with a region near Damascus.
+Abraham|boy|A biblical name associated with fatherhood of many.
+Acacia|girl|The acacia tree.
+Ace|boy|The highest-ranking card or a person who excels.
 Ada|girl|Noble.
+Adaline|girl|A variant of Adeline, associated with nobility.
+Adam|boy|Human; associated with earth.
+Addison|unisex|A surname meaning son of Adam or Addie.
 Adelaide|girl|Noble nature.
+Adeline|girl|Related to the Germanic element for noble.
+Adrian|boy|From Hadria.
+Adriana|girl|Feminine form of Adrian; associated with the ancient town of Hadria.
+Agatha|girl|From a Greek word for good.
+Agnes|girl|From Greek for pure or holy.
+Aileen|girl|A Scottish and Irish form used alongside Eileen.
+Ainsley|girl|From a Scottish place surname.
+Alaina|girl|A variant of Alana; interpretations vary.
+Alan|boy|A Breton name with disputed original meaning.
+Alana|girl|Feminine form related to Alan; the original meaning is disputed.
+Alaric|boy|Ruler of all, from Germanic elements.
+Alastair|boy|Scottish Gaelic form of Alexander.
+Alba|girl|Associated with dawn or the Latin word for white; also the Gaelic name of Scotland.
+Albert|boy|Noble and bright.
+Alberta|girl|Feminine form of Albert, combining nobility and brightness.
+Alden|boy|An English surname related to old or wise friendship.
+Alder|boy|The alder tree.
+Alec|boy|Short form of Alexander.
+Alessia|girl|Italian feminine form of Alexius, associated with defending or helping.
+Alexander|boy|Defender of people.
+Alexandra|girl|Defender of people.
+Alexis|girl|From Greek associated with protection or defence.
+Alfred|boy|Elf counsel.
+Alfreda|girl|Feminine form of Alfred, associated with counsel.
 Alice|girl|Of noble kind.
+Alina|girl|A name with several European origins, including a short form of Adelina.
+Alison|girl|A medieval diminutive of Alice.
+Alistair|boy|Scottish form of Alexander.
+Allegra|girl|Cheerful and lively, from Italian.
+Allison|girl|An English spelling variant of Alison.
+Alma|girl|A name associated with the Latin word for nourishing or kind.
+Alonso|boy|Spanish form related to Alfonso.
+Amanda|girl|Worthy of being loved.
+Amber|girl|The golden-orange gemstone or fossil resin.
 Amelia|girl|Associated with work and industriousness.
+Amelie|girl|French form of Amelia, associated with work and effort.
+Amity|girl|Friendship and goodwill.
+Amos|boy|A biblical Hebrew name associated with carrying or burden.
 Amy|girl|Beloved.
+Anastasia|girl|Resurrection.
+Andrew|boy|Brave; manly.
+Andromeda|girl|A name from Greek mythology, associated with the constellation.
+Angela|girl|Messenger or angel.
+Angelica|girl|Angelic or associated with a messenger.
+Angelina|girl|Diminutive form of Angela.
+Angus|boy|From a Gaelic name associated with one strength.
+Anita|girl|A diminutive of Ana, related to Anna and grace.
+Ann|girl|English form of Anna.
 Anna|girl|Grace; favour.
 Annabelle|girl|A combination of Anna and Belle.
+Annette|girl|French diminutive of Anne.
+Annie|girl|Familiar short form of Ann.
+Ansel|boy|From a Germanic name associated with divine protection.
+Anthea|girl|Associated with flowers and blossoming.
+Anthony|boy|From the Roman family name Antonius; meaning uncertain.
+Anton|boy|A form of Anthony, from the Roman family name Antonius.
+Antonia|girl|Feminine form of the Roman family name Antonius, of uncertain original meaning.
+Apollo|boy|The name of the Greek god of music and prophecy; its older meaning is uncertain.
+April|girl|The fourth month of the year.
+Arabella|girl|A medieval name of uncertain origin, possibly related to Annabel.
+Araminta|girl|A literary English name with uncertain original meaning.
+Archer|boy|A bowman.
+Archibald|boy|Genuine and bold, from Germanic elements.
+Archie|boy|A form of Archibald: genuine and bold.
+Ariana|girl|A form related to Ariadne or Ariana, with several proposed origins.
+Arielle|girl|Feminine form related to Ariel, meaning lion of God.
+Arlette|girl|French name used in English; the older origin is uncertain.
+Arlo|boy|An English literary name of uncertain origin.
+Arnold|boy|Eagle power, from Germanic elements.
+Arthur|boy|An ancient name whose original meaning is uncertain.
+Arwen|girl|A literary name from Tolkien's invented Sindarin language, meaning noble maiden.
+Ashley|girl|Ash-tree clearing, from an English place surname.
+Aspen|girl|The aspen tree.
+Aster|girl|A star or the star-shaped flower.
+Astrid|girl|A Norse name combining divine and beautiful or beloved.
+Athena|girl|The name of the Greek goddess of wisdom; the etymology is uncertain.
+Atlas|boy|A mythological Titan associated with bearing the heavens.
+Atticus|boy|From Attica, the region around ancient Athens.
+Aubrey|girl|From a Germanic name involving elves and power.
 Audrey|girl|Noble strength.
+August|boy|From Augustus, meaning majestic or venerable.
+Augustine|boy|Related to Augustus.
 Aurora|girl|Dawn.
+Austin|boy|Medieval English form of Augustine.
+Autumn|girl|The season of falling leaves and harvest.
 Ava|girl|A name with several proposed origins; the meaning is uncertain.
+Avery|unisex|A surname-derived name related to Alfred or Alberich.
+Azalea|girl|The flowering azalea shrub.
+Barbara|girl|From Greek for a foreigner or outsider.
+Barnaby|boy|English form of Barnabas.
+Barrett|boy|An English surname with disputed origins.
+Basil|boy|Royal or kingly, from Greek; also the herb.
 Beatrice|girl|One who brings happiness; associated with blessing.
+Beatrix|girl|Related to Beatrice, associated with blessing and happiness.
+Beckett|boy|A surname used as a given name; its original meaning is uncertain.
+Belinda|girl|A name of uncertain origin, established in English literature.
 Bella|girl|Beautiful; also a short form of Isabella.
+Benedict|boy|Blessed, from Latin.
+Benjamin|boy|Son of the right hand.
+Bennett|boy|Medieval English form of Benedict.
+Bernadette|girl|Feminine form of Bernard, associated with bear-like courage.
+Bernard|boy|Brave or hardy as a bear.
+Beryl|girl|A mineral and gemstone.
+Beth|girl|Short form of Elizabeth or Bethany.
 Bethany|girl|From the biblical place name Bethany.
+Betsy|girl|A familiar form of Elizabeth.
+Blaise|boy|From the Roman name Blasius, of uncertain origin.
+Blake|unisex|An English surname with roots referring to dark or fair colouring.
+Bodhi|boy|Awakening or enlightenment, from Sanskrit.
 Bonnie|girl|Pretty; charming.
+Bradley|boy|Broad clearing in Old English.
+Brandon|boy|A place surname associated with a broom-covered hill.
+Brendan|boy|An Irish saint's name traditionally associated with a prince.
+Brett|boy|A Breton or person from Brittany.
+Brian|boy|An Irish name often associated with nobility or strength.
+Briar|unisex|A thorny shrub or wild rose.
+Bridget|girl|An Irish name associated with strength or exaltation.
+Brielle|girl|A shortened form related to Gabrielle.
+Brittany|girl|Named after the region of Brittany in France.
+Brooke|girl|A small stream.
+Bruce|boy|A Scottish surname of Norman place-name origin.
+Bryan|boy|Spelling variant of Brian.
+Bryony|girl|The climbing bryony plant.
+Byron|boy|An English surname associated with cowsheds.
+Cadmus|boy|A figure from Greek mythology; the older name meaning is uncertain.
+Caius|boy|A variant of the Roman given name Gaius.
+Caleb|boy|Traditionally interpreted as faithful or wholehearted; origin debated.
+Callum|boy|Dove.
+Cameron|boy|A Scottish surname from Gaelic, traditionally associated with a crooked nose.
+Camilla|girl|Feminine form of Camillus, a Roman name associated with ceremonial attendants.
+Candace|girl|From a title for queens of ancient Kush.
+Candice|girl|English spelling variant of Candace.
+Cara|girl|Dear or beloved, associated with Italian and Latin.
+Carina|girl|An affectionate name related to dear or beloved.
+Carla|girl|Feminine form of Carl.
+Carmen|girl|A Spanish name linked with Mount Carmel; also resembles the Latin word for song.
+Carol|girl|A form of Caroline, also the English word for a festive song.
+Caroline|girl|Feminine form of Charles.
+Casey|unisex|From an Irish surname associated with watchfulness.
+Casper|boy|A form of Jasper, traditionally associated with a treasurer.
+Caspian|boy|Named for the Caspian Sea.
+Cassandra|girl|A figure in Greek myth known for prophecy; the original name meaning is disputed.
+Cecil|boy|From the Roman family name Caecilius.
+Cecilia|girl|From the Roman family name Caecilius.
+Cedar|unisex|The evergreen cedar tree.
+Cedric|boy|A literary name introduced by Walter Scott.
+Celeste|girl|Heavenly, from Latin.
+Celine|girl|French name associated with heaven or a Roman family name.
+Charity|girl|Generosity and love toward others.
+Charlene|girl|A feminine form of Charles.
+Charles|boy|Free person.
+Charlie|unisex|A familiar form of Charles.
 Charlotte|girl|A feminine form of Charles, associated with a free person.
+Chelsea|girl|From the English place-name Chelsea.
+Chester|boy|From an English place-name associated with a Roman fort.
 Chloe|girl|Young green shoot.
+Christabel|girl|A medieval and literary name combining Christ with a form of Isabel or belle.
+Christian|boy|A follower of Christ.
+Christina|girl|Follower of Christ.
+Christine|girl|A feminine name related to Christian.
+Christopher|boy|Bearer of Christ.
+Cindy|girl|A short form of Cynthia or Lucinda.
+Claire|girl|Clear or bright.
 Clara|girl|Bright; clear.
+Clarissa|girl|A form of Clara, associated with clarity and brightness.
+Clark|boy|From an occupational surname for a clerk or scholar.
+Clayton|boy|A place-name associated with a clay settlement.
+Clementine|girl|Gentle or merciful, from Clement.
+Cleo|girl|Short form of Cleopatra and other names with the Greek element for glory.
+Clifford|boy|A ford near a cliff or steep bank.
+Clive|boy|From an English surname associated with a cliff or slope.
+Clover|girl|The clover plant.
+Cody|boy|An Irish surname-derived given name.
+Colin|boy|A short form of Nicholas or an Anglicised Gaelic name.
+Colleen|girl|From the Irish word for a young girl.
+Conrad|boy|Bold counsel.
+Constance|girl|Steadfastness and constancy.
+Cora|girl|From Greek kore, meaning maiden.
+Coral|girl|From the precious marine material.
+Corbin|boy|A surname associated with a raven or crow.
+Cordelia|girl|A literary name of uncertain origin, used by Shakespeare.
+Cormac|boy|An old Irish name of disputed etymology.
+Cosette|girl|A French literary nickname from Les Misérables.
+Cyrus|boy|An ancient Persian royal name of uncertain meaning.
+Dahlia|girl|Named after the dahlia flower.
 Daisy|girl|The daisy flower.
+Dakota|unisex|From the Indigenous Dakota people's name, associated with allies.
+Damian|boy|From Greek associated with taming or mastering.
+Damon|boy|A Greek name associated with mastery or taming.
+Daniel|boy|God is my judge.
+Dante|boy|Short form of Durante, meaning enduring.
+Daphne|girl|Laurel tree, from Greek.
+Darius|boy|Ancient Persian royal name associated with holding goodness.
+Darren|boy|A modern name with uncertain origin.
+David|boy|Beloved.
+Dawn|girl|The first light of day.
+Declan|boy|An Irish saint's name of uncertain meaning.
+Delia|girl|Associated with Delos, the birthplace of Artemis in Greek mythology.
+Delilah|girl|A biblical Hebrew name with uncertain exact etymology.
+Della|girl|A short form of Adela, Adelaide or similar names.
+Denise|girl|Feminine form of Denis, associated with Dionysus.
+Dennis|boy|From Dionysius, associated with the Greek god Dionysus.
+Derek|boy|From Theodoric, associated with rule of the people.
+Desiree|girl|Desired or wished for.
+Desmond|boy|Named for the historical south Munster region of Ireland.
+Dexter|boy|From Latin dexter, right-handed or skilful; also a surname for a dyer.
+Diana|girl|Name of the Roman goddess of the hunt, associated with the divine.
+Dominic|boy|Belonging to the Lord.
+Donovan|boy|From an Irish surname linked with a dark or brown descendant.
+Dora|girl|Gift; often a short form of Dorothy or Theodora.
+Dorothy|girl|Gift of God.
+Douglas|boy|A Gaelic place-name meaning dark stream.
+Drew|unisex|Short form of Andrew.
+Duncan|boy|A Gaelic name traditionally associated with a dark-haired warrior.
+Dustin|boy|A surname-derived name related to an Old Norse personal name.
+Dylan|boy|Associated with the sea in Welsh tradition.
+Eden|girl|A biblical garden name associated with delight.
+Edgar|boy|Prosperity and spear, from Old English.
+Edith|girl|An Old English name combining prosperity and battle.
+Edmund|boy|Prosperity and protection, from Old English.
+Edna|girl|A biblical name associated with delight or pleasure.
+Edward|boy|Wealthy guardian.
+Edwin|boy|A wealthy or prosperous friend.
+Eileen|girl|An Irish form of a Norman French name.
+Eira|girl|Snow in Welsh.
+Elaina|girl|A form related to Elaine or Elena.
+Elaine|girl|An English form of a French name related to Helen.
 Eleanor|girl|An established name whose original meaning is uncertain.
+Elena|girl|A European form of Helen.
+Elijah|boy|My God is Yahweh.
+Elise|girl|French or German short form of Elizabeth.
 Eliza|girl|A form of Elizabeth: my God is an oath.
 Elizabeth|girl|My God is an oath.
 Ella|girl|A short form with several origins and meanings.
+Ellery|unisex|An English surname of uncertain origin.
+Ellie|girl|A familiar form of Eleanor, Ellen or Elizabeth.
+Elliot|unisex|A form related to Elijah.
+Elliott|boy|Variant of Elliot, historically related to Elias.
+Ellis|boy|A medieval English form related to Elias.
+Elodie|girl|French name of disputed older Germanic origin.
+Eloisa|girl|A form of Eloise.
 Eloise|girl|A name linked to the Germanic Helewidis; its meaning is debated.
+Elsa|girl|A short form of Elizabeth.
+Elsie|girl|A Scottish diminutive of Elizabeth.
+Elspeth|girl|Scottish form of Elizabeth.
+Elton|boy|An English place surname with several local origins.
+Ember|girl|A glowing fragment of a fire.
+Emerson|unisex|A surname meaning son of Emery or Emar.
+Emilia|girl|Feminine form of the Roman family name Aemilius.
 Emily|girl|From the Roman family name Aemilius; traditionally linked to rivalry.
 Emma|girl|Whole; universal.
+Emmanuel|boy|God is with us.
+Emmeline|girl|A medieval Germanic name related to Amelina.
+Emmett|boy|From an English surname possibly derived from Emma.
+Enoch|boy|A biblical Hebrew name associated with dedication.
+Eric|boy|A Norse name associated with eternal rule.
+Erin|girl|From the Irish name for Ireland.
+Ernest|boy|Serious, determined or earnest.
 Esme|girl|Loved; esteemed.
+Estelle|girl|Star.
+Ethan|boy|Firm; enduring.
+Eudora|girl|Good gift, from Greek.
+Eugene|boy|Well-born or noble.
+Eugenia|girl|Well-born or of noble birth.
 Eva|girl|Life.
+Evan|boy|Welsh form of John.
+Evangeline|girl|Bringer of good news or good tidings.
+Eve|girl|Life or living, from Hebrew.
 Evelyn|girl|From the name Aveline; its earlier meaning is uncertain.
+Everett|boy|From a Germanic name associated with boar-like bravery.
+Ewan|boy|Scottish Gaelic name of uncertain ancient origin.
+Ezra|boy|Help.
+Fabian|boy|From the Roman family name Fabius.
 Faith|girl|Trust; faith.
+Felicity|girl|Happiness and good fortune.
+Felix|boy|Happy; fortunate.
+Fergus|boy|A Gaelic name associated with strength and vigour.
+Fern|girl|The fern plant.
+Finch|unisex|A small songbird.
+Finley|boy|From Gaelic Fionnlagh, associated with fairness and heroism.
+Finn|boy|Fair; white.
+Fiona|girl|Fair or white, associated with Gaelic fionn.
+Fletcher|boy|An occupational surname for a maker of arrows.
+Flora|girl|Flower; the name of the Roman goddess of blossoms.
 Florence|girl|Flourishing; prosperous.
+Florian|boy|From Latin florus, associated with flowering.
+Forrest|boy|A surname associated with woodland.
+Frances|girl|Feminine form of Francis, associated with France.
+Francesca|girl|Italian feminine form of Francesco.
+Francis|boy|From a name associated with a French person or Frank.
+Frank|boy|Short form of Francis or a Germanic name associated with the Franks.
+Frederick|boy|Peaceful ruler.
 Freya|girl|Lady; associated with the Norse goddess.
+Gabriel|boy|God is my strength.
 Gabriella|girl|God is my strength.
+Gail|girl|A short form of Abigail.
+Gareth|boy|A name from Arthurian legend of uncertain origin.
+Garrett|boy|A form of Gerard or Gerald.
+Gavin|boy|A medieval Scottish form related to Gawain.
+Gemma|girl|Gem or precious stone, from Italian.
+Genevieve|girl|An old French name of uncertain Germanic or Celtic origin.
+Geoffrey|boy|A Norman name of Germanic origin, involving a peace element.
+George|boy|Farmer.
 Georgia|girl|A feminine form of George: farmer.
+Georgina|girl|Feminine form of George, associated with farming.
+Gerald|boy|Rule of the spear.
+Gilbert|boy|Bright pledge, from Germanic elements.
+Gillian|girl|A medieval feminine form of Julian.
+Giselle|girl|From a Germanic word for pledge.
+Gloria|girl|Glory or renown.
 Grace|girl|Grace; favour.
+Graham|boy|A Scottish surname of English place-name origin.
+Grant|boy|From a surname associated with greatness or tall stature.
+Gregory|boy|Watchful or alert.
+Greta|girl|A shortened form of Margaret, associated with pearl.
+Griffin|boy|An Anglicised form of Welsh Gruffudd; also a legendary creature.
+Gwendolyn|girl|A Welsh name combining fair or blessed with ring or bow.
+Hadrian|boy|From the ancient town of Hadria.
+Harmony|girl|Agreement and pleasing musical balance.
+Harold|boy|Army ruler, from Germanic elements.
+Harper|unisex|An occupational surname for a harp player.
 Harriet|girl|A feminine form of Henry: home ruler.
+Harry|boy|A form of Henry: home ruler.
+Harvey|boy|A Breton name associated with battle and worthiness.
+Hayden|boy|An English surname derived from various place-names.
 Hazel|girl|The hazel tree.
+Heath|boy|Open uncultivated land.
+Heather|girl|The flowering heather plant.
+Hector|boy|A Greek mythological name associated with holding or steadfastness.
+Heidi|girl|A German short form of Adelaide.
+Helen|girl|An ancient Greek name often associated with light or a torch.
+Hendrix|boy|From a surname derived from Hendrik, a form of Henry.
+Henrietta|girl|Feminine form of Henry.
+Henry|boy|Home ruler.
+Hilda|girl|From a Germanic element meaning battle.
+Hollis|unisex|From an English surname associated with holly trees.
 Holly|girl|The holly plant.
+Honor|girl|Integrity, respect and honour.
 Hope|girl|Hope; expectation.
+Howard|boy|An English surname of several possible origins.
+Hubert|boy|Bright mind or spirit, from Germanic elements.
+Hugo|boy|Mind; spirit.
+Ian|boy|Scottish Gaelic form of John.
+Ignatius|boy|From the Roman name Egnatius; later associated with fire.
+Imogen|girl|A Shakespearean name, possibly originating as a form of Innogen.
+India|girl|A geographical name taken from India.
+Indigo|unisex|A deep blue pigment and colour.
+Ingrid|girl|A Norse name associated with the deity Ing and beauty.
+Irene|girl|Peace, from Greek.
+Iris|girl|Rainbow in Greek; also the name of a flower.
+Isaac|boy|He will laugh.
 Isabel|girl|A form of Elizabeth: my God is an oath.
 Isabella|girl|A form of Elizabeth: my God is an oath.
 Isla|girl|From the Scottish island name Islay.
+Ivor|boy|A Scandinavian-derived name associated with the yew bow and warrior.
 Ivy|girl|The ivy plant.
-Jade|girl|The green gemstone.
-Jane|girl|God is gracious.
-Jasmine|girl|The jasmine flower.
-Jessica|girl|A literary name introduced by Shakespeare; often linked to a Hebrew root.
-Josephine|girl|God will add.
-Joy|girl|Happiness; delight.
-Julia|girl|From the Roman family name Julius; earlier meaning uncertain.
-Juliet|girl|A form of Julia.
-Kate|girl|A form of Katherine, traditionally associated with purity.
-Katherine|girl|Traditionally associated with purity; its earlier origin is uncertain.
-Laura|girl|Laurel.
-Lily|girl|The lily flower.
-Lucy|girl|Light.
-Luna|girl|Moon.
-Mabel|girl|Lovable.
-Maisie|girl|A form of Margaret: pearl.
-Margaret|girl|Pearl.
-Maria|girl|A form of Mary; its original meaning is debated.
-Mary|girl|An ancient name with several proposed meanings.
-Matilda|girl|Strength in battle.
-Mia|girl|A short form of Maria; also associated with the word mine.
-Millie|girl|A short form of names including Mildred and Millicent.
-Molly|girl|A form of Mary.
-Naomi|girl|Pleasantness.
-Natalie|girl|Associated with Christmas Day.
-Nora|girl|A short form of Honora or Eleanor.
-Olive|girl|The olive tree; associated with peace.
-Olivia|girl|Associated with the olive tree.
-Ophelia|girl|Help; assistance.
-Penelope|girl|An ancient Greek name whose original meaning is uncertain.
-Phoebe|girl|Bright; radiant.
-Poppy|girl|The poppy flower.
-Rose|girl|The rose flower.
-Rosie|girl|A familiar form of Rose.
-Ruby|girl|The red gemstone.
-Scarlett|girl|From the name of the rich red colour and cloth.
-Sophia|girl|Wisdom.
-Sophie|girl|Wisdom.
-Stella|girl|Star.
-Summer|girl|The summer season.
-Thea|girl|Goddess; also a short form of longer names.
-Victoria|girl|Victory.
-Violet|girl|The violet flower.
-Willow|girl|The willow tree.
-Zoe|girl|Life.
-Aaron|boy|An ancient name with uncertain origin, often interpreted as exalted.
-Adam|boy|Human; associated with earth.
-Adrian|boy|From Hadria.
-Albert|boy|Noble and bright.
-Alexander|boy|Defender of people.
-Alfred|boy|Elf counsel.
-Andrew|boy|Brave; manly.
-Anthony|boy|From the Roman family name Antonius; meaning uncertain.
-Archie|boy|A form of Archibald: genuine and bold.
-Arthur|boy|An ancient name whose original meaning is uncertain.
-Benjamin|boy|Son of the right hand.
-Blake|unisex|An English surname with roots referring to dark or fair colouring.
-Caleb|boy|Traditionally interpreted as faithful or wholehearted; origin debated.
-Callum|boy|Dove.
-Charles|boy|Free person.
-Charlie|unisex|A familiar form of Charles.
-Christopher|boy|Bearer of Christ.
-Daniel|boy|God is my judge.
-David|boy|Beloved.
-Dylan|boy|Associated with the sea in Welsh tradition.
-Edward|boy|Wealthy guardian.
-Elijah|boy|My God is Yahweh.
-Elliot|unisex|A form related to Elijah.
-Ethan|boy|Firm; enduring.
-Ezra|boy|Help.
-Felix|boy|Happy; fortunate.
-Finn|boy|Fair; white.
-Frederick|boy|Peaceful ruler.
-Gabriel|boy|God is my strength.
-George|boy|Farmer.
-Harry|boy|A form of Henry: home ruler.
-Henry|boy|Home ruler.
-Hugo|boy|Mind; spirit.
-Isaac|boy|He will laugh.
 Jack|boy|A form of John: God is gracious.
 Jacob|boy|Traditionally interpreted as holder of the heel or supplanter.
+Jacqueline|girl|French feminine form of Jacques, related to Jacob.
+Jade|girl|The green gemstone.
 James|boy|An English form of Jacob.
+Jamie|girl|Familiar form of James, also used independently.
+Jane|girl|God is gracious.
+Janet|girl|A diminutive of Jane.
+Janice|girl|A name derived from Jane.
+Jared|boy|A biblical Hebrew name commonly associated with descent.
+Jasmine|girl|The jasmine flower.
+Jason|boy|Healer, from Greek.
 Jasper|boy|Traditionally associated with a treasurer.
+Jeffrey|boy|A spelling variant of Geoffrey.
+Jenna|girl|A modern name related to Jennifer or a form of Jenny.
+Jennifer|girl|Cornish form of Guinevere, often interpreted as fair or blessed.
+Jeremy|boy|English form of Jeremiah.
+Jerome|boy|Sacred name, from Greek.
+Jesse|boy|A biblical Hebrew name of debated meaning.
+Jessica|girl|A literary name introduced by Shakespeare; often linked to a Hebrew root.
+Joanna|girl|Feminine form of John, associated with divine graciousness.
+Jocelyn|girl|A medieval name of Germanic origin, historically also masculine.
+Joel|boy|The Lord is God.
 John|boy|God is gracious.
+Jolene|girl|A modern name combining Jo with the ending -lene.
+Jonah|boy|Dove, from Hebrew.
+Jonas|boy|A form of Jonah.
 Jonathan|boy|God has given.
+Jordan|boy|Named after the River Jordan, associated with descending.
 Joseph|boy|God will add.
+Josephine|girl|God will add.
 Joshua|boy|God is salvation.
+Josiah|boy|A biblical name invoking the Lord's support or healing.
+Joy|girl|Happiness; delight.
+Joyce|girl|An English name derived from the Breton saint's name Judoc.
 Jude|boy|Praised.
+Judith|girl|Woman from Judah.
+Julia|girl|From the Roman family name Julius; earlier meaning uncertain.
 Julian|boy|From the Roman family name Julius.
+Juliet|girl|A form of Julia.
+June|girl|The sixth month of the year.
+Justice|unisex|Fairness and the principle of doing what is right.
+Justin|boy|Just or fair, from Latin.
+Kai|boy|A name with many origins, including Hawaiian for sea.
+Karen|girl|A Danish form of Katherine.
+Karl|boy|A Germanic form of Charles.
+Kate|girl|A form of Katherine, traditionally associated with purity.
+Katherine|girl|Traditionally associated with purity; its earlier origin is uncertain.
+Keira|girl|An Anglicised form of Irish Ciara, associated with dark hair or complexion.
+Keith|boy|A Scottish territorial surname.
+Kelly|girl|From an Irish surname with several possible origins.
+Kendall|unisex|From the English place-name Kendal.
+Kendra|girl|A modern feminine form associated with Kenneth or Kendrick.
+Kenneth|boy|An Anglicised form of Gaelic names associated with fire or handsome appearance.
+Kieran|boy|From Irish Ciarán, meaning little dark one.
+Kimberly|girl|An English place surname.
+Kirk|boy|From a surname meaning church.
+Kristen|girl|A form related to Christine or Christian.
+Lacey|girl|From an English surname of Norman origin.
+Lachlan|boy|A Scottish Gaelic name historically referring to a person from Scandinavia.
+Lana|girl|A name with multiple origins, including a short form of names ending in -lana.
+Lance|boy|A name related to Lancelot and the word for a spear.
+Lane|unisex|An English surname associated with a narrow road.
+Laura|girl|Laurel.
+Lavinia|girl|A Roman legendary name with uncertain etymology.
+Lawrence|boy|A form of Laurence, associated with Laurentum.
+Leander|boy|Lion-man, from Greek.
+Leanne|girl|A compound of Lee and Anne.
+Leif|boy|Heir or descendant, from Old Norse.
+Leila|girl|Arabic-derived name meaning night.
+Lennon|unisex|From an Irish surname.
+Lenora|girl|A form related to Eleanor.
 Leo|boy|Lion.
+Leon|boy|Lion, from Greek.
+Leona|girl|Feminine form of Leo, associated with a lion.
+Leonard|boy|Brave lion, from Germanic elements.
+Leopold|boy|From Germanic elements associated with people and boldness.
+Leslie|girl|A Scottish place surname used as a given name.
 Liam|boy|A form of William: resolute protector.
+Lilian|girl|A name related to Lily or Elizabeth.
+Lillian|girl|A spelling variant of Lilian.
+Lily|girl|The lily flower.
+Lincoln|boy|From the English city and surname.
+Linnea|girl|Named after the twinflower plant.
+Lionel|boy|Little lion.
+Lloyd|boy|Grey or brown, from Welsh llwyd.
 Logan|unisex|Little hollow.
+Lorelei|girl|A literary and geographical name associated with a rock on the Rhine.
+Lorenzo|boy|Italian form of Laurence.
+Lorraine|girl|Named after the French region of Lorraine.
 Louis|boy|Famous in battle.
+Louisa|girl|Feminine form of Louis.
+Louise|girl|French feminine form of Louis.
 Lucas|boy|From Lucania.
+Lucia|girl|Feminine form of Lucius, traditionally associated with light.
+Lucille|girl|French diminutive of Lucia.
+Lucy|girl|Light.
 Luke|boy|From Lucania.
+Luna|girl|Moon.
+Luther|boy|A German surname-derived given name.
+Lydia|girl|A woman from Lydia, an ancient region of Anatolia.
+Lyra|girl|A lyre; also a constellation name.
+Mabel|girl|Lovable.
+Macy|girl|A surname-derived given name of uncertain original meaning.
+Madeline|girl|English form of Magdalene, referring to Magdala.
+Madison|girl|A surname-derived name, originally a patronymic.
+Mae|girl|A form of May or Mary.
+Magnolia|girl|Named for the magnolia tree and its flowers.
+Maisie|girl|A form of Margaret: pearl.
+Maisy|girl|A variant of Maisie, a Scottish diminutive of Margaret.
+Malcolm|boy|Devotee of Saint Columba, from Gaelic.
+Marceline|girl|Feminine form of Marcel, related to the Roman name Marcellus.
+Marcus|boy|A Roman name traditionally linked to Mars.
+Margaret|girl|Pearl.
+Maria|girl|A form of Mary; its original meaning is debated.
+Marianne|girl|A combined form of Mary and Anne.
+Marigold|girl|The golden marigold flower.
+Marina|girl|Of the sea, from Latin.
+Marissa|girl|A modern name related to Maris or Maria.
+Marley|unisex|From several English place surnames, often associated with clearings.
+Martha|girl|Lady or mistress, from Aramaic.
+Martin|boy|From Martinus, associated with Mars.
+Mary|girl|An ancient name with several proposed meanings.
+Mason|boy|An occupational surname for a stoneworker.
+Mathea|girl|A feminine form of Matthew or Matthias, associated with God's gift.
+Matilda|girl|Strength in battle.
 Matthew|boy|Gift of God.
+Matthias|boy|Gift of God, related to Matthew.
 Max|boy|Greatest; a short form of Maximilian.
+Maxine|girl|Feminine form of Maximus, associated with greatness.
+Maxton|boy|An English or Scottish place surname used as a given name.
+Melanie|girl|Dark or black, from Greek.
+Melinda|girl|A modern name, possibly combining Mel with Linda.
+Melissa|girl|Honeybee, from Greek.
+Melody|girl|A musical tune.
+Melvin|boy|A Scottish surname-derived name with disputed origins.
+Meredith|girl|A Welsh name of uncertain ancient meaning.
+Mia|girl|A short form of Maria; also associated with the word mine.
 Michael|boy|Who is like God?
+Mila|girl|A Slavic short form using an element meaning dear or gracious.
 Miles|boy|A name with several proposed origins.
+Millie|girl|A short form of names including Mildred and Millicent.
+Mirabel|girl|Admirable or wonderful, associated with Latin mirabilis.
+Miranda|girl|Worthy of admiration.
+Mitchell|boy|An English surname variant of Michael.
+Moira|girl|Anglicised Irish form of Mary.
+Molly|girl|A form of Mary.
+Monica|girl|A name of uncertain ancient origin.
+Monroe|unisex|A Scottish surname referring to origins near the River Roe.
+Montague|boy|From a Norman place-name meaning pointed hill.
+Morgan|girl|A Welsh name possibly associated with the sea.
+Morris|boy|English form of Maurice, from a Latin name associated with Mauretania.
+Nancy|girl|A familiar form of Ann.
+Naomi|girl|Pleasantness.
+Natalie|girl|Associated with Christmas Day.
+Natasha|girl|Russian diminutive of Natalia.
 Nathan|boy|He has given.
+Nathaniel|boy|God has given.
+Neil|boy|An Anglicised Gaelic name of uncertain origin.
+Nella|girl|A shortened form of names such as Eleanor or Antonella.
+Nelson|boy|Son of Neil or Nell.
+Nerissa|girl|A literary name associated with Greek sea nymphs.
+Neville|boy|A Norman place surname meaning new settlement.
+Niamh|girl|Radiance or brightness, from Irish.
 Nicholas|boy|Victory of the people.
+Nicole|girl|French feminine form of Nicholas, victory of the people.
+Nigel|boy|A medieval form of a name related to Neil.
+Nina|girl|A short form found in several languages; its meaning depends on origin.
 Noah|boy|Rest; comfort.
+Noelle|girl|Christmas, from French.
+Nola|girl|A name with several origins, sometimes a short form of Fionnuala.
+Nolan|boy|From an Irish surname associated with a noble or renowned person.
+Nora|girl|A short form of Honora or Eleanor.
+Oakley|boy|Oak-tree clearing.
+Ocean|unisex|The vast body of saltwater.
+Octavia|girl|From Latin for eighth.
+Odette|girl|A French name related to a Germanic element for wealth.
+Odin|boy|The name of the Norse deity, associated with inspiration or frenzy.
+Olive|girl|The olive tree; associated with peace.
 Oliver|boy|Traditionally associated with the olive tree; earlier origin uncertain.
+Olivia|girl|Associated with the olive tree.
+Onyx|unisex|A dark or banded variety of chalcedony.
+Oona|girl|An English spelling of Irish Úna, with debated original meaning.
+Ophelia|girl|Help; assistance.
+Orion|boy|A hunter in Greek mythology and a constellation.
+Orson|boy|Bear cub, from Norman French.
 Oscar|boy|An established name with Irish and Germanic interpretations.
+Oswald|boy|Divine power, from Old English.
+Otis|boy|A surname derived from a form of Otto.
+Otto|boy|From a Germanic element associated with wealth.
 Owen|boy|A Welsh name often interpreted as well-born.
+Paloma|girl|Dove, from Spanish.
+Parker|boy|An occupational surname for a park keeper.
+Patricia|girl|Feminine form of Patrick, associated with noble birth.
+Patrick|boy|Nobleman or patrician.
+Pearl|girl|The gemstone produced by certain molluscs.
+Penelope|girl|An ancient Greek name whose original meaning is uncertain.
+Percival|boy|An Arthurian name of uncertain origin, traditionally linked with piercing a valley.
+Peregrine|boy|Traveller or pilgrim, from Latin peregrinus.
 Peter|boy|Rock; stone.
+Petra|girl|Rock or stone, feminine form of Peter.
+Peyton|unisex|From an English place surname.
 Philip|boy|Lover of horses.
+Philippa|girl|Feminine form of Philip, lover of horses.
+Phoebe|girl|Bright; radiant.
+Phoenix|boy|A mythical bird associated with renewal.
+Pierce|boy|A medieval form of Peter.
+Poppy|girl|The poppy flower.
+Primrose|girl|The primrose flower.
+Priscilla|girl|A Roman diminutive related to ancient or venerable.
+Prudence|girl|Careful judgment and wisdom.
+Quentin|boy|Fifth, from Latin.
+Quincy|boy|A French place surname from a Roman personal name.
+Quinn|unisex|An Irish surname derived from Conn.
 Rafael|boy|God has healed.
+Ralph|boy|Wolf counsel, from Germanic elements.
+Randall|boy|A name related to Randolph, associated with shield and wolf.
+Raymond|boy|Wise protection, from Germanic elements.
+Reese|unisex|Anglicised spelling of Welsh Rhys, associated with enthusiasm.
+Regina|girl|Queen, from Latin.
+Reginald|boy|Counsel and power, from Germanic elements.
+Remington|boy|An English place surname.
+Remy|unisex|French form of Remigius, traditionally associated with an oarsman.
+Renée|girl|Reborn, from French.
 Reuben|boy|Behold, a son.
+Rhiannon|girl|Welsh mythological name associated with a divine queen.
+Rhys|boy|Enthusiasm or ardour, from Welsh.
+Richard|boy|Brave ruler, from Germanic elements.
+Riley|boy|From an English place surname or an Irish family name.
+Rita|girl|Short form of Margarita, associated with pearl.
+River|unisex|A natural flowing waterway.
 Robert|boy|Bright fame.
+Roberta|girl|Feminine form of Robert, associated with bright fame.
+Robin|boy|A diminutive of Robert; also a songbird.
+Rodney|boy|An English place surname.
+Roger|boy|Famous spear, from Germanic elements.
+Roland|boy|Famous land, from Germanic elements.
+Roman|boy|A Roman or citizen of Rome.
+Ronald|boy|A Norse-derived name associated with counsel and rule.
+Ronin|boy|A modern given name, also the Japanese term for a masterless samurai.
+Rory|boy|Red king, from Irish Ruaidhrí.
+Rosalie|girl|A name related to the rose flower.
+Rosalind|girl|A Germanic name historically associated with a horse and gentleness; later linked to roses.
+Rose|girl|The rose flower.
+Rosemary|girl|The fragrant herb, or a compound of Rose and Mary.
+Rosie|girl|A familiar form of Rose.
+Rowan|boy|Associated with the rowan tree or an Irish surname.
+Rowena|girl|A legendary and literary name of uncertain origin.
+Ruby|girl|The red gemstone.
+Rupert|boy|German form of Robert.
+Russell|boy|From a Norman surname associated with reddish hair.
+Ryan|boy|From an Irish surname traditionally associated with a little king.
+Sabrina|girl|The Latin name of the River Severn.
+Sage|boy|A wise person or the fragrant herb.
+Samantha|girl|A name likely formed from Samuel with a feminine ending.
+Samson|boy|A biblical Hebrew name associated with the sun.
 Samuel|boy|Traditionally interpreted as heard by God.
+Sandra|girl|Short form of Alexandra.
+Sandy|unisex|Short form of Alexander or Alexandra.
+Sawyer|boy|An occupational surname for someone who saws wood.
+Scarlett|girl|From the name of the rich red colour and cloth.
+Scott|boy|A person from Scotland.
 Sebastian|boy|From Sebaste; associated with reverence.
+Seraphina|girl|Related to the seraphim, the fiery celestial beings in biblical tradition.
+Serena|girl|Calm, clear or tranquil.
+Seth|boy|A biblical Hebrew name associated with appointment.
+Seymour|boy|A Norman place surname.
+Sharon|girl|A biblical place-name referring to a plain.
+Shiloh|unisex|A biblical place-name with disputed etymology.
+Sienna|girl|Named after the reddish-brown pigment and the Italian city.
+Sierra|girl|Mountain range, from Spanish.
+Silas|boy|A biblical name possibly related to Silvanus.
+Silvan|boy|Of woodland or forest.
 Simon|boy|He has heard.
+Simone|girl|French feminine form of Simon.
+Skye|girl|The Isle of Skye or the sky.
+Skylar|unisex|A form of the Dutch surname Schuyler, associated with scholarship.
+Sol|unisex|Sun in Latin and Spanish; also a short form of Solomon.
+Sonia|girl|A form of Sophia, meaning wisdom.
+Sophia|girl|Wisdom.
+Sophie|girl|Wisdom.
+Spencer|boy|An occupational surname for a steward or dispenser of provisions.
+Stacy|girl|Short form of Anastasia or related names.
+Stanley|boy|Stony clearing, from Old English.
+Stella|girl|Star.
+Stephanie|girl|Feminine form of Stephen, meaning crown.
+Stephen|boy|Crown or wreath, from Greek.
+Sterling|boy|A surname and word associated with high quality or silver currency.
+Stuart|boy|From an occupational surname meaning steward.
+Sullivan|boy|An Irish surname of debated meaning, often associated with dark eyes.
+Summer|girl|The summer season.
+Susan|girl|Lily, related to the Hebrew name Shoshannah.
+Sylvia|girl|Of the forest.
+Tabitha|girl|Gazelle, from Aramaic.
+Tamara|girl|Date palm, from Hebrew.
+Tanner|boy|An occupational surname for a leather worker.
+Tara|girl|An Irish place-name associated with the Hill of Tara.
+Tate|boy|A surname-derived name, possibly related to an Old Norse name meaning cheerful.
+Taylor|unisex|An occupational surname for a maker of clothes.
+Terrence|boy|From the Roman family name Terentius.
+Tessa|girl|A short form of Theresa.
+Thaddeus|boy|A biblical name of uncertain original meaning.
+Thalia|girl|Blooming or flourishing, from Greek.
+Thea|girl|Goddess; also a short form of longer names.
+Theodora|girl|Gift of God.
 Theodore|boy|Gift of God.
+Theresa|girl|A name of uncertain Greek origin.
 Thomas|boy|Twin.
+Tiffany|girl|From Theophania, meaning manifestation of God.
+Timothy|boy|Honouring God, from Greek.
+Tobias|boy|God is good, from Hebrew.
 Toby|boy|God is good.
+Trinity|girl|The unity of three; a Christian theological name.
+Tristan|boy|A legendary name linked with the Celtic name Drustan; later associated with sadness.
+Troy|boy|Named after ancient Troy.
+True|unisex|Truthfulness or faithfulness.
+Tyler|boy|An occupational surname for a tile maker.
+Ulysses|boy|Latin form of Odysseus.
+Ursula|girl|Little bear, from Latin.
+Vale|unisex|A valley.
+Valerie|girl|From a Latin family name associated with being strong or healthy.
+Vanessa|girl|Literary name coined by Jonathan Swift.
+Vaughn|boy|From Welsh bychan, meaning small.
+Verity|girl|Truthfulness.
+Veronica|girl|A form related to Berenice, associated with bringing victory.
+Victor|boy|Conqueror or winner, from Latin.
+Victoria|girl|Victory.
+Vincent|boy|Conquering, from Latin.
+Violet|girl|The violet flower.
+Vivian|girl|From Latin vivus, meaning alive.
+Vivienne|girl|French feminine form of Vivian.
+Walter|boy|Army ruler, from Germanic elements.
+Warren|boy|A Norman surname derived from a place-name.
+Wendy|girl|A modern literary name popularised by Peter Pan.
+Wesley|boy|Western clearing, from Old English.
+Wilfred|boy|Desire for peace, from Old English.
 William|boy|Resolute protector.
+Willow|girl|The willow tree.
+Winston|boy|An English place surname.
+Winter|unisex|The coldest season of the year.
+Wren|girl|A small songbird.
+Wyatt|boy|From a medieval form of an Old English name associated with battle.
+Wynn|unisex|A Welsh name related to fair or blessed; also an English name associated with joy.
+Xander|boy|Short form of Alexander.
+Xavier|boy|From a Basque place-name meaning new house.
+Yves|boy|A French name associated with the yew tree.
+Yvette|girl|French feminine form of Yves, associated with the yew tree.
+Yvonne|girl|French feminine form of Yvon.
+Zachariah|boy|The Lord remembers.
 Zachary|boy|God has remembered.
+Zane|boy|An English surname-derived name of uncertain origin.
+Zara|girl|A name with multiple origins, including forms related to Zahra.
+Zelda|girl|Short form of Griselda.
+Zephyr|boy|The west wind, from Greek.
+Zoe|girl|Life.
+
 [Hebrew]
 Abigail|girl|My father's joy.
 Adina|girl|Gentle; delicate.
 Ahava|girl|Love.
 Aliza|girl|Joyful.
+Amir|boy|Treetop in Hebrew; a separate Arabic name means prince.
+Ariel|unisex|Lion of God.
 Ariella|girl|Lion of God.
+Asher|boy|Happy; blessed.
+Avi|boy|My father; also a short form of longer names.
 Aviva|girl|Springlike; fresh.
+Avraham|boy|Father of a multitude.
+Barak|boy|Lightning.
 Batya|girl|Daughter of God.
+Boaz|boy|Traditionally interpreted as strength.
 Chava|girl|Life.
 Dalia|girl|A branch; distinct from the flower name Dahlia.
 Deborah|girl|Bee.
+Dov|boy|Bear.
+Eitan|boy|Firm; enduring.
+Eli|boy|Ascent; my God, depending on spelling and origin.
 Eliana|girl|My God has answered.
+Eliezer|boy|My God is help.
 Elisheva|girl|My God is an oath.
+Eliyahu|boy|My God is Yahweh.
 Esther|girl|Often linked to a Persian word for star; origin debated.
+Ezekiel|boy|God strengthens.
+Gideon|boy|One who cuts down.
 Hadassah|girl|Myrtle.
 Hannah|girl|Grace; favour.
+Ilan|boy|Tree.
+Immanuel|boy|God is with us.
+Itamar|boy|Island of palms.
 Leah|girl|An ancient name whose original meaning is uncertain.
+Lev|boy|Heart in Hebrew; a separate name means lion in Slavic languages.
+Lior|unisex|My light.
 Liora|girl|My light.
+Malachi|boy|My messenger.
 Maya|girl|A name with several origins; in modern Hebrew often linked to water.
+Micah|boy|Who is like God?
 Miriam|girl|An ancient name with several proposed meanings.
+Moshe|boy|Traditionally associated with being drawn out of water.
 Naomi|girl|Pleasantness.
+Natan|boy|He has given.
 Noa|girl|Movement; distinct from the name Noah.
+Noam|unisex|Pleasantness.
+Oren|boy|Pine tree.
 Orli|girl|My light.
 Rachel|girl|Ewe.
+Raphael|boy|God has healed.
 Rebecca|girl|Traditionally associated with binding or joining; origin debated.
 Rivka|girl|The Hebrew form of Rebecca.
 Ruth|girl|Friendship; companionship.
 Sarah|girl|Princess.
+Shai|unisex|Gift.
+Shalom|unisex|Peace.
 Shira|girl|Song; poetry.
 Talia|girl|Dew of God.
 Tamar|girl|Date palm.
-Yael|girl|Ibex; mountain goat.
-Zahava|girl|Golden.
-Amir|boy|Treetop in Hebrew; a separate Arabic name means prince.
-Ariel|unisex|Lion of God.
-Asher|boy|Happy; blessed.
-Avi|boy|My father; also a short form of longer names.
-Avraham|boy|Father of a multitude.
-Barak|boy|Lightning.
-Boaz|boy|Traditionally interpreted as strength.
-Dov|boy|Bear.
-Eli|boy|Ascent; my God, depending on spelling and origin.
-Eliezer|boy|My God is help.
-Eliyahu|boy|My God is Yahweh.
-Eitan|boy|Firm; enduring.
-Ezekiel|boy|God strengthens.
-Gideon|boy|One who cuts down.
-Ilan|boy|Tree.
-Immanuel|boy|God is with us.
-Itamar|boy|Island of palms.
-Lev|boy|Heart in Hebrew; a separate name means lion in Slavic languages.
-Lior|unisex|My light.
-Malachi|boy|My messenger.
-Micah|boy|Who is like God?
-Moshe|boy|Traditionally associated with being drawn out of water.
-Natan|boy|He has given.
-Noam|unisex|Pleasantness.
-Oren|boy|Pine tree.
-Raphael|boy|God has healed.
-Shai|unisex|Gift.
-Shalom|unisex|Peace.
 Uri|boy|My light.
+Yael|girl|Ibex; mountain goat.
 Yair|boy|He will shine.
 Yonatan|boy|God has given.
+Zahava|girl|Golden.
+
 [Islamic]
 Aaliyah|girl|High; exalted.
 Aamina|girl|Safe; secure.
-Aisha|girl|Living; alive.
-Aliyah|girl|High; exalted.
-Amal|unisex|Hope.
-Amani|girl|Wishes; aspirations.
-Amina|girl|Trustworthy; faithful, depending on Arabic spelling.
-Amira|girl|Princess; leader.
-Asma|girl|Supreme; lofty.
-Aya|girl|A sign; a verse.
-Ayah|girl|A sign; a verse.
-Aziza|girl|Dear; powerful.
-Basma|girl|Smile.
-Bushra|girl|Good news.
-Dalia|girl|A vine; meaning varies with language and spelling.
-Dua|girl|Prayer; supplication.
-Farah|girl|Joy.
-Fatima|girl|One who abstains; traditionally associated with weaning.
-Habiba|girl|Beloved.
-Hafsa|girl|Young lioness.
-Hana|girl|Happiness in Arabic; other origins have different meanings.
-Hanan|unisex|Compassion; tenderness.
-Hiba|girl|Gift.
-Iman|unisex|Faith.
-Inaya|girl|Care; attention.
-Jamila|girl|Beautiful.
-Khadija|girl|Traditionally associated with a child born early.
-Layla|girl|Night.
-Lina|girl|Tender; also associated with a type of palm.
-Mariam|girl|An Arabic form of Maryam; original meaning debated.
-Maryam|girl|An ancient name whose original meaning is debated.
-Muna|girl|Wishes; desires.
-Nadia|girl|Tender or generous in Arabic; a separate Slavic name means hope.
-Nafisa|girl|Precious; valuable.
-Naima|girl|At ease; comfortable.
-Nawal|girl|Gift; generosity.
-Noor|unisex|Light.
-Nur|unisex|Light.
-Rahma|girl|Mercy.
-Rania|girl|One who gazes attentively.
-Ruqayyah|girl|Often associated with rising or advancement.
-Safa|girl|Purity; clarity.
-Safiya|girl|Pure; a close friend.
-Salma|girl|Safe; peaceful.
-Samira|girl|An evening companion.
-Sana|girl|Radiance; splendour, depending on Arabic spelling.
-Sumayya|girl|An early Arabic name often associated with elevation.
-Tasnim|girl|A spring in Paradise mentioned in the Quran.
-Yasmin|girl|Jasmine.
-Zahra|girl|Radiant; flowering, depending on Arabic spelling.
-Zainab|girl|Traditionally associated with a fragrant flowering tree.
 Abdullah|boy|Servant of God.
 Abdulrahman|boy|Servant of the Most Merciful.
 Adil|boy|Just; fair.
 Ahmad|boy|Most praiseworthy.
 Ahmed|boy|A spelling of Ahmad: most praiseworthy.
+Aisha|girl|Living; alive.
 Ali|boy|High; exalted.
+Aliyah|girl|High; exalted.
+Amal|unisex|Hope.
+Amani|girl|Wishes; aspirations.
 Amin|boy|Trustworthy; faithful.
+Amina|girl|Trustworthy; faithful, depending on Arabic spelling.
 Amir|boy|Prince; commander.
+Amira|girl|Princess; leader.
 Anas|boy|Affection; friendliness.
+Asma|girl|Supreme; lofty.
+Aya|girl|A sign; a verse.
+Ayah|girl|A sign; a verse.
 Ayman|boy|Blessed; fortunate.
 Aziz|boy|Powerful; dear.
+Aziza|girl|Dear; powerful.
+Basma|girl|Smile.
 Bilal|boy|Associated with moisture and refreshment.
+Bushra|girl|Good news.
+Dalia|girl|A vine; meaning varies with language and spelling.
+Dua|girl|Prayer; supplication.
 Fahad|boy|Leopard.
 Faisal|boy|One who distinguishes or judges.
-Faris|boy|Knight; horseman.
+Farah|girl|Joy.
 Farid|boy|Unique; precious.
+Faris|boy|Knight; horseman.
+Fatima|girl|One who abstains; traditionally associated with weaning.
+Habiba|girl|Beloved.
+Hafsa|girl|Young lioness.
 Hamza|boy|Traditionally associated with strength and a lion.
+Hana|girl|Happiness in Arabic; other origins have different meanings.
+Hanan|unisex|Compassion; tenderness.
 Harun|boy|The Arabic form of Aaron; original meaning uncertain.
 Hasan|boy|Good; handsome.
 Hassan|boy|A common spelling associated with goodness or beauty.
+Hiba|girl|Gift.
 Husayn|boy|A diminutive of Hasan: good; handsome.
 Ibrahim|boy|Father of a multitude.
 Idris|boy|A prophetic name whose original meaning is uncertain.
 Ilyas|boy|The Arabic form of Elijah: my God is Yahweh.
+Iman|unisex|Faith.
 Imran|boy|Prosperity; an inhabited place.
+Inaya|girl|Care; attention.
 Ismail|boy|God hears.
 Jamal|boy|Beauty.
+Jamila|girl|Beautiful.
 Karim|boy|Generous; noble.
+Khadija|girl|Traditionally associated with a child born early.
 Khalid|boy|Lasting; enduring.
+Layla|girl|Night.
+Lina|girl|Tender; also associated with a type of palm.
 Luqman|boy|A Quranic name whose original meaning is uncertain.
 Mahmud|boy|Praised.
 Malik|boy|King; owner.
 Mansur|boy|Victorious; supported.
+Mariam|girl|An Arabic form of Maryam; original meaning debated.
+Maryam|girl|An ancient name whose original meaning is debated.
 Muhammad|boy|Praised; praiseworthy.
+Muna|girl|Wishes; desires.
 Musa|boy|The Arabic form of Moses; original origin debated.
 Mustafa|boy|Chosen.
 Nabil|boy|Noble.
+Nadia|girl|Tender or generous in Arabic; a separate Slavic name means hope.
+Nafisa|girl|Precious; valuable.
+Naima|girl|At ease; comfortable.
 Nasir|boy|Helper; supporter.
+Nawal|girl|Gift; generosity.
+Noor|unisex|Light.
+Nur|unisex|Light.
 Omar|boy|Flourishing; long-lived.
+Rahma|girl|Mercy.
+Rania|girl|One who gazes attentively.
 Rashid|boy|Rightly guided.
-Rayyan|boy|Well-watered; also the name of a gate of Paradise in Islamic tradition.
 Rayan|boy|A spelling of Rayyan: well-watered.
+Rayyan|boy|Well-watered; also the name of a gate of Paradise in Islamic tradition.
 Ridwan|boy|Contentment; acceptance.
+Ruqayyah|girl|Often associated with rising or advancement.
 Saad|boy|Happiness; good fortune.
 Saeed|boy|Happy; fortunate.
+Safa|girl|Purity; clarity.
+Safiya|girl|Pure; a close friend.
 Salim|boy|Safe; sound.
+Salma|girl|Safe; peaceful.
 Sami|boy|Elevated; noble, depending on Arabic spelling.
 Samir|boy|An evening companion.
+Samira|girl|An evening companion.
+Sana|girl|Radiance; splendour, depending on Arabic spelling.
 Sulaiman|boy|The Arabic form of Solomon, associated with peace.
+Sumayya|girl|An early Arabic name often associated with elevation.
 Tariq|boy|Night visitor; morning star.
+Tasnim|girl|A spring in Paradise mentioned in the Quran.
 Umar|boy|Flourishing; long-lived.
 Usman|boy|A spelling of Uthman, an early Arabic name.
 Waleed|boy|Newborn child.
 Yahya|boy|The Arabic form of John, associated with God's grace.
 Yasin|boy|From the opening letters of a Quranic chapter; literal meaning is uncertain.
+Yasmin|girl|Jasmine.
 Yusuf|boy|God will add.
+Zahra|girl|Radiant; flowering, depending on Arabic spelling.
 Zaid|boy|Increase; growth.
+Zainab|girl|Traditionally associated with a fragrant flowering tree.
 Zayd|boy|Increase; growth.
 Zayn|boy|Beauty; grace.
