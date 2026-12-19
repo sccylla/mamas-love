@@ -1,0 +1,44 @@
+'use strict';
+const assert=require('node:assert/strict');
+const crypto=require('node:crypto');
+const fs=require('node:fs');
+const {chromium}=require('playwright');
+const fixture=require('./helpers/redis.cjs');
+(async()=>{
+ const storage=await fixture();
+ const salt=crypto.randomBytes(24).toString('hex'),password='local-test-password';
+ process.env.ADMIN_PASSWORD_HASH=`scrypt:${salt}:${crypto.scryptSync(password,salt,64,{N:32768,r:8,p:1,maxmem:64*1024*1024}).toString('hex')}`;
+ process.env.UPSTASH_REDIS_REST_URL=storage.url;process.env.UPSTASH_REDIS_REST_TOKEN='cms-test-token';
+ const testFile=process.env.TEST_MP4;if(!testFile||!fs.existsSync(testFile))throw Error('Set TEST_MP4 to a short H.264 MP4 file.');
+ const app=require('../scripts/dev-server.cjs');await new Promise(r=>app.listen(0,'127.0.0.1',r));
+ const base='http://127.0.0.1:'+app.address().port;
+ const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||'/usr/bin/chromium',args:['--no-sandbox','--disable-dev-shm-usage']});
+ try{
+  const page=await browser.newPage({viewport:{width:1280,height:850}});
+  await page.goto(base+'/admin');
+  await page.locator('input[name=password]').fill(password);
+  await page.getByRole('button',{name:'Sign in'}).click();
+  await page.getByRole('link',{name:'Manage & upload videos ↗'}).click();
+  await page.locator('#videoFile').setInputFiles(testFile);
+  await page.locator('#videoTitle').fill('Actual MP4 test');
+  await page.locator('#videoDescription').fill('Video upload and playback integration test.');
+  await page.locator('#videoSteps').fill('First step | Watch the clip.');
+  await page.locator('#publishVideo').click();
+  await page.locator('#publishedVideos').getByText('Actual MP4 test').waitFor();
+  const reader=await browser.newPage();
+  await reader.goto(base+'/videos');
+  const lesson=reader.locator('.video-lesson').filter({hasText:'Actual MP4 test'});
+  await lesson.waitFor();assert.equal(await reader.locator('.video-lesson').count(),2);
+  await lesson.locator('video').evaluate(async video=>{video.muted=true;await video.play();});
+  await reader.waitForFunction(()=>[...document.querySelectorAll('video')].some(v=>v.currentTime>0.3));
+  assert.ok(await lesson.locator('video').evaluate(v=>v.videoWidth===640&&v.currentTime>0));
+  await page.setViewportSize({width:390,height:844});
+  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);assert.equal(overflow,false);
+  await page.locator('#publishedVideos').getByRole('button',{name:'Edit'}).click();
+  await page.locator('#videoTitle').fill('Updated real MP4 test');await page.locator('#publishVideo').click();
+  await page.locator('#publishedVideos').getByText('Updated real MP4 test').waitFor();
+  page.on('dialog',d=>d.accept());await page.locator('#publishedVideos').getByRole('button',{name:'Remove'}).click();
+  await page.locator('#publishedVideos').getByText('No uploaded videos yet.',{exact:false}).waitFor();
+  console.log('PASS browser: real file selection, admin publish, separate public player playback, mobile width, metadata editing and removal.');
+ }finally{await browser.close();await Promise.all([new Promise(r=>app.close(r)),new Promise(r=>storage.server.close(r))]);}
+})().catch(e=>{console.error(e);process.exitCode=1;});
