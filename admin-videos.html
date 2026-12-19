@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#352044">
+<title>Video manager | Mama’s Love</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/admin.css?v=video-manager-1"><link rel="stylesheet" href="assets/admin-videos.css?v=1">
+<script src="assets/admin-videos.js?v=1" defer></script>
+</head>
+<body>
+<header class="admin-header"><a href="index.html" aria-label="Mama’s Love home"><img src="assets/brand/mamas-love-logo-on-dark.svg" width="250" height="65" alt="Mama’s Love"></a><span class="workspace-label">VIDEO MANAGER</span><a class="site-link" href="/videos" target="_blank" rel="noopener">View videos ↗</a><button id="videoLogout" type="button" hidden>Sign out</button></header>
+<main class="video-admin-main">
+<nav class="video-admin-nav" aria-label="Admin navigation"><a href="/admin">Blog manager</a><span aria-current="page">Video manager</span><a href="/video-studio/">Video studio</a></nav>
+<p id="managerStatus" class="status" role="status" aria-live="polite">Checking your session…</p>
+<p id="managerError" class="error" role="alert" hidden></p>
+<section id="signInPrompt" class="login-panel" hidden><h1>Sign in to manage videos.</h1><p>Use your existing Mama’s Love admin account.</p><a class="video-link-button" href="/admin">Go to admin sign-in</a></section>
+<section id="videoManager" hidden>
+<div class="video-manager-heading"><div><span class="eyebrow">YOUR VIDEO LIBRARY</span><h1>Manage your videos</h1><p class="muted">Upload an MP4 and publish it to the public video library.</p></div><a class="video-link-button" href="/videos" target="_blank" rel="noopener">View public library ↗</a></div>
+<div class="video-admin-grid">
+<div class="video-admin-card">
+<h2 id="videoFormTitle">Upload a new video</h2>
+<form id="videoForm"><fieldset id="videoFields">
+<div id="fileArea"><label class="video-drop" id="dropZone"><span class="video-drop-symbol" aria-hidden="true">↑</span><strong>Choose or drop an MP4 video</strong><small>Up to 20 MB · H.264 / AAC recommended</small><input type="file" accept="video/mp4,.mp4" id="videoFile" required></label><p class="muted" id="fileInfo">No video selected.</p><video class="local-video-preview" id="localPreview" controls playsinline preload="auto" hidden></video></div>
+<label>Video title<input id="videoTitle" required minlength="3" maxlength="120" placeholder="Give your video a title"></label>
+<label>Category<input id="videoCategory" required minlength="2" maxlength="60" list="videoCategories" value="Baby care"><datalist id="videoCategories"><option>Baby care</option><option>Pregnancy</option><option>Newborn care</option><option>Postpartum</option><option>Motherhood</option><option>Family life</option><option>Product showcase</option></datalist></label>
+<label>Description<textarea id="videoDescription" required minlength="5" maxlength="1200" rows="4" placeholder="Tell viewers what the video is about."></textarea></label>
+<label>Written steps (optional)<textarea id="videoSteps" rows="4" maxlength="6500" placeholder="One step per line. Use Title | Description for a heading and extra detail."></textarea></label>
+<p class="muted">A video thumbnail will be generated from the file when possible.</p>
+<progress id="uploadProgress" class="video-progress" max="100" value="0" hidden></progress>
+<p id="uploadStatus" class="muted" role="status" aria-live="polite"></p>
+<div class="video-form-actions"><button type="submit" class="primary" id="publishVideo" disabled>Upload &amp; publish</button><button type="button" id="cancelEdit" hidden>Cancel edit</button></div>
+</fieldset><button type="button" id="cancelUpload" hidden>Cancel upload</button></form>
+</div>
+<aside class="video-admin-card"><h2>Published uploads</h2><p id="videoUsage" class="muted"></p><meter id="storageMeter" min="0" max="1" value="0"></meter><p class="muted">Your original site videos remain available and are not counted here.</p><div id="publishedVideos" class="video-upload-list"></div></aside>
+</div>
+</section>
+</main>
+</body>
+</html>
