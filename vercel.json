@@ -11,6 +11,18 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/sitemap-blog.xml",
+      "destination": "/api/blog?view=sitemap"
+    },
+    {
+      "source": "/blog/:id",
+      "destination": "/api/blog?id=:id"
+    },
+    {
+      "source": "/blog",
+      "destination": "/api/blog"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -137,5 +149,7 @@
         }
       ]
     }
-  ]
+  ],
+  "buildCommand": "node scripts/generate-name-pages.cjs && node scripts/generate-sitemaps.cjs",
+  "outputDirectory": "."
 }

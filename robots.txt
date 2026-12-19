@@ -6,3 +6,4 @@ Disallow: /api/
 Sitemap: https://www.mamaslove.ng/sitemap.xml
 Sitemap: https://www.mamaslove.ng/sitemap-baby-names.xml
 Sitemap: https://www.mamaslove.ng/sitemap-family.xml
+Sitemap: https://www.mamaslove.ng/sitemap-blog.xml

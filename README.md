@@ -24,7 +24,7 @@ To run the admin area, shared blog and comments locally, put the Redis credentia
 
 ## Deploy
 
-Vercel serves the static pages and the Node functions in `api/`. Publish the repository root; no build command or dependency installation is required. `vercel.json` enables clean URLs and protects the admin page and server source paths. Local navigation also uses explicit `.html` paths. Other static hosts can serve the information and trackers, but need compatible Node hosting for the admin, shared posts, pictures and comments.
+Vercel serves the static pages and the Node functions in `api/`. Publish the repository root; Vercel runs the name-page generator and the sitemap generator automatically on every build, with no third-party Node dependencies required. `vercel.json` enables clean URLs and protects the admin page and server source paths. Local navigation also uses explicit `.html` paths. Other static hosts can serve the information and trackers, but need compatible Node hosting for the admin, shared posts, pictures and comments.
 
 All current page shells use `assets/app.js`, `assets/style.css`, `assets/brand.css`, `assets/footer.css`, `assets/blog.css` and the final shared `assets/refinements.css` layer. `health.html` remains an alias for the women's wellbeing page.
 
@@ -162,3 +162,7 @@ Personal Oríkì research references: National Open University of Nigeria, YOR 3
 ### Family resource library
 
 The `/family` hub, `/family-tools`, `/name-collections`, `/pregnancy-guide`, `/baby-development`, and `/parenting-guides` expose static HTML resources with canonical URLs and breadcrumb structured data. All are included in the main sitemap and `sitemap-family.xml`. The new family tools run in-browser; hospital bag, sleep and contraction entries use local storage. The library republishes the existing educational guide and development content with links back to the original tools and blog discussion. The new library is informational, not a clinically reviewed service.
+
+## Automatic search discovery
+
+The production build regenerates all three static XML sitemaps from the public HTML pages (canonical URLs only, excluding noindex pages, duplicate aliases and private source directories). Run `node scripts/generate-name-pages.cjs && node scripts/generate-sitemaps.cjs` locally after updating name catalogue assets or adding static pages. `/blog` lists published CMS articles and `/sitemap-blog.xml` reads the live published-post collection, so new published posts have crawlable `/blog/<id>` permalinks without a deployment; drafts are excluded. Existing guide canonical URLs and `/learn#id` discussion links are preserved. The sitemap is advertised in robots.txt. Search engines decide if and when to index pages.
