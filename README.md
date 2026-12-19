@@ -166,3 +166,11 @@ The `/family` hub, `/family-tools`, `/name-collections`, `/pregnancy-guide`, `/b
 ## Automatic search discovery
 
 The production build regenerates all three static XML sitemaps from the public HTML pages (canonical URLs only, excluding noindex pages, duplicate aliases and private source directories). Run `node scripts/generate-name-pages.cjs && node scripts/generate-sitemaps.cjs` locally after updating name catalogue assets or adding static pages. `/blog` lists published CMS articles and `/sitemap-blog.xml` reads the live published-post collection, so new published posts have crawlable `/blog/<id>` permalinks without a deployment; drafts are excluded. Existing guide canonical URLs and `/learn#id` discussion links are preserved. The sitemap is advertised in robots.txt. Search engines decide if and when to index pages.
+
+## Admin video uploads
+
+Sign in at `/admin` and choose **Manage & upload videos** (the authenticated video manager is at `/admin-videos`). Select an H.264/AAC MP4, enter a title, category and description, optionally add written steps, then select Upload & publish. Published uploads appear on `/videos` alongside the original lessons. The manager supports editing video details and permanently removing uploaded videos.
+
+The uploader currently stages MP4s in 512 KiB sections in the connected Redis database, with a 20 MiB per-video limit and a 64 MiB total uploaded-video budget. Expired or canceled incomplete uploads are not public. Playback and downloads stream the stored sections and support byte range requests. Original static videos do not count against this budget. Redis is a short-video fallback; move to object storage when capacity is available if you need a larger collection or substantial video traffic.
+
+Run `node tests/video-upload.test.cjs` for authentication, validation, staging, publishing, download, seeking, editing and removal checks. Optionally set `TEST_MP4` to a real MP4 larger than 512 KiB for the API test. The browser integration test uses Playwright and Chromium with `TEST_MP4` set to a playable 640-pixel-wide MP4.
