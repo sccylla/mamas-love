@@ -85,8 +85,13 @@ async function test(name, run) { await run(); count++; console.log('PASS ' + nam
    assert.equal((await call('/api/posts?admin=1')).status,401);cookie='';
   });
   await test('login attempts are rate limited with a retry interval', async () => {
-   let result;for(let i=0;i<11;i++)result=await call('/api/admin',{action:'login',username:'admin',password:'wrong'});
-   assert.equal(result.status,429);assert.equal(result.headers.get('retry-after'),'900');
+   for(let i=0;i<5;i++)assert.equal((await call('/api/admin',{action:'login',username:'admin',password:'wrong'})).status,401);
+   const result=await call('/api/admin',{action:'login',username:'admin',password:'wrong'});
+   assert.equal(result.status,429);assert.equal(result.headers.get('retry-after'),'60');
+   assert.doesNotMatch(result.data.error,/15 minutes/);
+   const key=[...storage.expires.keys()].find(key=>key.startsWith('mamas:cms:login:v2:'));
+   assert.ok(key);storage.expires.set(key,Date.now()-1);
+   assert.equal((await login()).status,200);assert.equal(storage.values.has(key),false);
   });
   await test('missing storage never creates a browser-only admin session', async () => {
    delete process.env.UPSTASH_REDIS_REST_URL;delete process.env.UPSTASH_REDIS_REST_TOKEN;
