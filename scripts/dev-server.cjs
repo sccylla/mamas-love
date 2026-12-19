@@ -6,7 +6,7 @@ const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const env = path.join(root, '.env');
 if (fs.existsSync(env) && process.loadEnvFile) process.loadEnvFile(env);
-const handlers = Object.fromEntries(['admin', 'posts', 'media', 'comments', 'studio', 'studio-video', 'blog'].map(name => [`/api/${name}`, require(`../api/${name}`)]));
+const handlers = Object.fromEntries(['admin', 'posts', 'media', 'comments', 'studio', 'studio-video', 'blog', 'videos', 'video-file'].map(name => [`/api/${name}`, require(`../api/${name}`)]));
 const types = { '.xml': 'application/xml; charset=utf-8', '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.mp4': 'video/mp4', '.txt': 'text/plain; charset=utf-8', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.zip': 'application/zip', '.webmanifest': 'application/manifest+json' };
 const server = http.createServer(async (req, res) => {
   try {
@@ -46,7 +46,7 @@ const server = http.createServer(async (req, res) => {
       if (req.method === 'HEAD') return res.end();
       return fs.createReadStream(file, { start, end }).pipe(res);
     }
-    if (path.basename(file) === 'admin.html') { res.setHeader('Cache-Control', 'no-store'); res.setHeader('X-Frame-Options', 'DENY'); }
+    if (['admin.html','admin-videos.html'].includes(path.basename(file))) { res.setHeader('Cache-Control', 'no-store'); res.setHeader('X-Frame-Options', 'DENY'); }
     if (req.method === 'HEAD') return res.end();
     fs.createReadStream(file).pipe(res);
   } catch { res.writeHead(500); res.end('The request could not be completed.'); }
