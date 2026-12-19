@@ -17,7 +17,7 @@ module.exports = async function fixture() {
     if (name === 'HGETALL') return [...(hashes.get(args[0]) || new Map()).entries()].flat();
     if (name === 'LRANGE') return (lists.get(args[0]) || []).slice(Number(args[1]), Number(args[2]) + 1);
     if (name === 'EVAL' && args[0].includes('-- login-rate')) {
-      const key = args[2], count = Number(get(key) || 0) + 1; values.set(key, count); if (count === 1) expires.set(key, Date.now() + 900000); return count;
+      const key = args[2], count = Number(get(key) || 0) + 1; values.set(key, count); if (count === 1) expires.set(key, Date.now() + 60000); return count;
     }
     if (name === 'EVAL' && args[0].includes('-- save-post')) {
       const [, , key, id, revision, encoded] = args;
